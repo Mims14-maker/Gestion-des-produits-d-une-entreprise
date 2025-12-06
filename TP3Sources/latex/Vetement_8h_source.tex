@@ -1,0 +1,52 @@
+\doxysection{Vetement.\+h}
+\hypertarget{Vetement_8h_source}{}\label{Vetement_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00002\ \textcolor{comment}{\ *\ Click\ nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-\/default.txt\ to\ change\ this\ license}}
+\DoxyCodeLine{00003\ \textcolor{comment}{\ *\ Click\ nbfs://nbhost/SystemFileSystem/Templates/cppFiles/class.h\ to\ edit\ this\ template}}
+\DoxyCodeLine{00004\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{comment}{/*\ }}
+\DoxyCodeLine{00007\ \textcolor{comment}{\ *\ File:\ \ \ Vetement.h}}
+\DoxyCodeLine{00008\ \textcolor{comment}{\ *\ Author:\ etudiant}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *\ Created\ on\ 3\ octobre\ 2025,\ 23\ h\ 51}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#ifndef\ VETEMENT\_H}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#define\ VETEMENT\_H}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#include\ "{}Produit.h"{}}}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{namespace\ }commerce}
+\DoxyCodeLine{00020\ \{}
+\DoxyCodeLine{00021\ \ \ }
+\DoxyCodeLine{00026\ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcommerce_1_1Vetement}{Vetement}}:\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}}}
+\DoxyCodeLine{00027\ \ \ \{}
+\DoxyCodeLine{00028\ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00029\ \ \ \ \ \mbox{\hyperlink{classcommerce_1_1Vetement}{Vetement}}\ (\textcolor{keywordtype}{double}\ p\_prix,\ \textcolor{keyword}{const}\ std::string\&\ p\_code,\ \textcolor{keyword}{const}\ std::string\&\ p\_description,\textcolor{keyword}{const}\ std\ ::string\&\ p\_taille,\textcolor{keyword}{const}\ std::string\&\ p\_couleur);\ \ \ \ \ \ \ }
+\DoxyCodeLine{00030\ \ \ \ \ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{comment}{//Accesseurs}}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classcommerce_1_1Vetement_a4bb712214b829e8b3fdb01706c23dd38}{reqTaille}}\ ()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classcommerce_1_1Vetement_a9f5a2119b439143f4b1620848099fd3a}{reqCouleur}}\ ()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00034\ \ \ \ \ }
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{comment}{//Opérateur\ de\ compraison\ d'égalité}}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{bool}\ operator==\ (\textcolor{keyword}{const}\ \mbox{\hyperlink{classcommerce_1_1Vetement}{Vetement}}\&\ p\_vetement)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00037\ \ \ \ \ }
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keyword}{virtual}\ std::string\ \mbox{\hyperlink{classcommerce_1_1Vetement_af6787ec88f444ee399d6357737247ff2}{reqProduitFormate}}()\ \ \textcolor{keyword}{const}\ ;}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keyword}{virtual}\ std::unique\_ptr<Produit>\ \mbox{\hyperlink{classcommerce_1_1Vetement_ad057c79607d925bc065c807f319b6c88}{clone}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00040\ \ \ \ \ }
+\DoxyCodeLine{00041\ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00042\ \ \ \ \ std::\ string\ m\_taille;}
+\DoxyCodeLine{00043\ \ \ \ \ std::string\ m\_couleur;}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordtype}{void}\ verifieInvariant()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00045\ \ \ }
+\DoxyCodeLine{00046\ \ \ \};}
+\DoxyCodeLine{00047\ \ \ }
+\DoxyCodeLine{00048\ \}\ \textcolor{comment}{/*\ namespace\ commerce\ */}}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ VETEMENT\_H\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00051\ }
+
+\end{DoxyCode}

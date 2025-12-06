@@ -1,0 +1,9 @@
+<map id="Date.h" name="Date.h">
+<area shape="rect" id="Node000001" title="Fichier qui contient l&#39;interface de la classe Date qui sert au maintien et à la manipulation des date..." alt="" coords="136,5,201,31"/>
+<area shape="rect" id="Node000002" href="$Catalogue_8h_source.html" title=" " alt="" coords="5,79,105,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,40,75,81,72,76,137,36"/>
+<area shape="rect" id="Node000003" href="$Date_8cpp.html" title="Implantation de la classe Date." alt="" coords="129,79,209,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,44,171,79,166,79,166,44"/>
+<area shape="rect" id="Node000004" href="$ProduitTesteur_8cpp.html" title="Implémentation de la classe de base abstraite Produit. Note: aucune définition de la méthode virtuell..." alt="" coords="233,79,411,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="207,34,298,76,296,81,204,39"/>
+</map>

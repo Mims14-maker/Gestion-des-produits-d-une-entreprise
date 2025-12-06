@@ -1,0 +1,76 @@
+\doxysection{Assertion\+Exception Class Reference}
+\hypertarget{classAssertionException}{}\label{classAssertionException}\index{AssertionException@{AssertionException}}
+
+
+Classe pour la gestion des erreurs d\textquotesingle{}assertion.  
+
+
+
+
+{\ttfamily \#include $<$Contrat\+Exception.\+h$>$}
+
+
+
+Inheritance diagram for Assertion\+Exception\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=190pt]{classAssertionException__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Assertion\+Exception\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=190pt]{classAssertionException__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classAssertionException_a869330c0c416a0373c581a14f53ddde1}{Assertion\+Exception}} (const std\+::string \&p\+\_\+fichier, unsigned int p\+\_\+ligne, const std\+::string \&p\+\_\+expression)
+\begin{DoxyCompactList}\small\item\em Constructeur de la classe \doxylink{classAssertionException}{Assertion\+Exception} ~\newline
+ Le constructeur public \doxylink{classAssertionException}{Assertion\+Exception(...)}initialise sa classe de base \doxylink{classContratException}{Contrat\+Exception}. On n\textquotesingle{}a pas d\textquotesingle{}attribut local. Cette classe est intéressante pour son TYPE lors du traitement des exceptions. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classContratException}{Contrat\+Exception}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classContratException_a13b3365dfac9e93521e8773c3eac71f1}{Contrat\+Exception}} (const std\+::string \&p\+\_\+fichier, unsigned int p\+\_\+ligne, const std\+::string \&p\+\_\+expression, const std\+::string \&p\+\_\+message)
+\begin{DoxyCompactList}\small\item\em Constructeur de la classe de base \doxylink{classContratException}{Contrat\+Exception}. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classContratException_a59c9ed58985dcdd70af4ee50b2937707}{req\+Texte\+Exception}} () const
+\begin{DoxyCompactList}\small\item\em Construit le texte complet relié à l\textquotesingle{}exception de contrat. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe pour la gestion des erreurs d\textquotesingle{}assertion. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classAssertionException_a869330c0c416a0373c581a14f53ddde1}\label{classAssertionException_a869330c0c416a0373c581a14f53ddde1} 
+\index{AssertionException@{AssertionException}!AssertionException@{AssertionException}}
+\index{AssertionException@{AssertionException}!AssertionException@{AssertionException}}
+\doxysubsubsection{\texorpdfstring{AssertionException()}{AssertionException()}}
+{\footnotesize\ttfamily Assertion\+Exception\+::\+Assertion\+Exception (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{p\+\_\+fichier,  }\item[{unsigned int}]{p\+\_\+ligne,  }\item[{const std\+::string \&}]{p\+\_\+expression }\end{DoxyParamCaption})}
+
+
+
+Constructeur de la classe \doxylink{classAssertionException}{Assertion\+Exception} ~\newline
+ Le constructeur public \doxylink{classAssertionException}{Assertion\+Exception(...)}initialise sa classe de base \doxylink{classContratException}{Contrat\+Exception}. On n\textquotesingle{}a pas d\textquotesingle{}attribut local. Cette classe est intéressante pour son TYPE lors du traitement des exceptions. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em p\+\_\+fichier} & chaîne de caractères représentant le fichier source dans lequel a eu lieu l\textquotesingle{}erreur \\
+\hline
+{\em p\+\_\+ligne} & un entier représentant la ligne où a eu lieu l\textquotesingle{}erreur \\
+\hline
+{\em p\+\_\+expression} & Test logique qui a échoué \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{ContratException_8h}{Contrat\+Exception.\+h}}\item 
+\mbox{\hyperlink{ContratException_8cpp}{Contrat\+Exception.\+cpp}}\end{DoxyCompactItemize}

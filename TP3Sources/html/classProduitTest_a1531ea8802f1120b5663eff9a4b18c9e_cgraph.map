@@ -1,0 +1,9 @@
+<map id="ProduitTest::reqProduitFormate" name="ProduitTest::reqProduitFormate">
+<area shape="rect" id="Node000001" title="méthode retournant les informations formatées sur le produit." alt="" coords="5,77,228,102"/>
+<area shape="rect" id="Node000002" href="$classcommerce_1_1Produit.html#a4d05b881cc599e8474e355695deb2e41" title="fonction accesseur récupérant le code." alt="" coords="276,5,429,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,74,264,46,266,52,165,79"/>
+<area shape="rect" id="Node000003" href="$classcommerce_1_1Produit.html#a865c71f5d5981de4dd8309c368cb93df" title="fonction accesseur récupérant la description." alt="" coords="276,69,429,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="228,87,262,87,262,92,228,92"/>
+<area shape="rect" id="Node000004" href="$classcommerce_1_1Produit.html#a380d3c93962ac8444e40aca8131cc138" title="fonction accesseur récupérant le prix." alt="" coords="276,133,429,173"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="165,100,266,127,264,132,164,105"/>
+</map>

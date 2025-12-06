@@ -1,0 +1,11 @@
+<map id="commerce::Catalogue::reqCatalogueFormate" name="commerce::Catalogue::reqCatalogueFormate">
+<area shape="rect" id="Node000001" title="méthode retournant les informations formatées du catalogue." alt="" coords="5,51,176,91"/>
+<area shape="rect" id="Node000002" href="$classutil_1_1Date.html#ad92d1e9c4d570c5f31a8e06cf2e1ae8c" title="retourne une date formatée dans une chaîne de caracères (string)" alt="" coords="224,29,428,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,58,210,54,211,59,177,63"/>
+<area shape="rect" id="Node000005" href="$classcommerce_1_1Catalogue.html#ac50ad684e43119777b805f6ffa9c64a3" title="fonction accesseur récupérant le nom du catalogue." alt="" coords="243,79,409,119"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="177,79,230,85,230,91,176,84"/>
+<area shape="rect" id="Node000003" href="$classutil_1_1Date.html#a1807d80266630099b0daf45c642c2fb1" title="retourne l&#39;année de la date" alt="" coords="476,5,628,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="428,28,462,25,463,30,429,34"/>
+<area shape="rect" id="Node000004" href="$classutil_1_1Date.html#a0f16b8e6a2530c2454136c6f46cfc105" title="retourne le jour de la date" alt="" coords="484,55,620,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="429,51,471,56,470,61,428,56"/>
+</map>

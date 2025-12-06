@@ -1,0 +1,10 @@
+<map id="util::Date::estBissextile" name="util::Date::estBissextile">
+<area shape="rect" id="Node000001" title="Détermine si une année est bissextile ou non." alt="" coords="412,31,587,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="539,21,528,13,499,9,476,11,464,16,461,22,468,29,464,32,456,22,460,12,475,6,499,4,530,8,542,17"/>
+<area shape="rect" id="Node000002" href="$classutil_1_1Date.html#a71bac78eaab11b8a6c4e9c239665593f" title="Vérifie la validité d&#39;une date." alt="" coords="197,31,364,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="398,46,364,46,364,41,398,41"/>
+<area shape="rect" id="Node000003" href="$classutil_1_1Date.html#a7547e00e413145092c9b6b24f14959d6" title="Assigne une date à l&#39;objet courant." alt="" coords="5,5,149,31"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="183,34,149,30,150,24,184,29"/>
+<area shape="rect" id="Node000004" href="$classutil_1_1Date.html#a47bf553a8ca3322b2a34c3d28e459480" title="constructeur avec paramètres On construit un objet Date à partir de valeurs passées en paramètres...." alt="" coords="17,55,138,80"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="184,57,139,63,138,58,183,52"/>
+</map>

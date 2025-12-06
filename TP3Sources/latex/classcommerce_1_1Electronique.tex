@@ -1,0 +1,172 @@
+\doxysection{commerce\+::Electronique Class Reference}
+\hypertarget{classcommerce_1_1Electronique}{}\label{classcommerce_1_1Electronique}\index{commerce::Electronique@{commerce::Electronique}}
+
+
+Classe dérivée de la classe produit.  
+
+
+
+
+{\ttfamily \#include $<$Electronique.\+h$>$}
+
+
+
+Inheritance diagram for commerce\+::Electronique\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=215pt]{classcommerce_1_1Electronique__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for commerce\+::Electronique\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=215pt]{classcommerce_1_1Electronique__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcommerce_1_1Electronique_a133e4df76c2d11f080f1ef33375a7d87}{Electronique}} (double p\+\_\+prix, const std\+::string \&p\+\_\+code, const std\+::string \&p\+\_\+description, int p\+\_\+garantie\+Mois, bool p\+\_\+est\+Reconditionne)
+\begin{DoxyCompactList}\small\item\em Constructeur avec paramètres Initialisation de l\textquotesingle{}objet selon la valeur reçu en paramètre. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classcommerce_1_1Electronique_a1d5f0c486f22836c7401de57216461d2}{req\+Garantie\+Mois}} () const
+\begin{DoxyCompactList}\small\item\em fonction accesseur récupérant la durée de la garantie. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classcommerce_1_1Electronique_a7acc9e3c6133eaffa9a6b6bd1e8f81ae}{req\+Est\+Reconditionne}} () const
+\begin{DoxyCompactList}\small\item\em fonction accesseur récupérant le booleen true ou false. \end{DoxyCompactList}\item 
+\Hypertarget{classcommerce_1_1Electronique_a558f1ebb410004a11551cb3c501d8ac4}\label{classcommerce_1_1Electronique_a558f1ebb410004a11551cb3c501d8ac4} 
+bool {\bfseries operator==} (const \mbox{\hyperlink{classcommerce_1_1Electronique}{Electronique}} \&p\+\_\+electronique) const
+\item 
+virtual std\+::string \mbox{\hyperlink{classcommerce_1_1Electronique_a4b7751292961daeab7dfd58a65e09db6}{req\+Produit\+Formate}} () const
+\begin{DoxyCompactList}\small\item\em méthode retournant les informations formatées sur le produit. \end{DoxyCompactList}\item 
+virtual std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}} $>$ \mbox{\hyperlink{classcommerce_1_1Electronique_ae311937cf7e2c4053469f670cb9693f3}{clone}} () const override
+\begin{DoxyCompactList}\small\item\em Crée une copie polymorphique de l\textquotesingle{}objet. ~\newline
+ Cette méthode virtuelle permet de cloner un objet sans connaître son type exact à la compilation. Elle est utilisée pour créer une copie profonde de l\textquotesingle{}objet, en allouant de la mémoire pour le nouveau clone. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classcommerce_1_1Produit}{commerce\+::\+Produit}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcommerce_1_1Produit_afb6e81806efc04678eb337d6e1e8aa5b}{Produit}} (double p\+\_\+prix, const std \+::string \&p\+\_\+code, const std\+::string \&p\+\_\+description)
+\begin{DoxyCompactList}\small\item\em Constructeur de la classe \doxylink{classcommerce_1_1Produit}{Produit}. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classcommerce_1_1Produit_a380d3c93962ac8444e40aca8131cc138}{req\+Prix}} () const
+\begin{DoxyCompactList}\small\item\em fonction accesseur récupérant le prix. \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{classcommerce_1_1Produit_a4d05b881cc599e8474e355695deb2e41}{req\+Code}} () const
+\begin{DoxyCompactList}\small\item\em fonction accesseur récupérant le code. \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{classcommerce_1_1Produit_a865c71f5d5981de4dd8309c368cb93df}{req\+Description}} () const
+\begin{DoxyCompactList}\small\item\em fonction accesseur récupérant la description. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcommerce_1_1Produit_a9af5d619bdbbb034c3050fd77e371ca2}{asg\+Prix}} (double p\+\_\+prix)
+\begin{DoxyCompactList}\small\item\em Modification du prix avec le nouvel prix reçu en paramètre. \end{DoxyCompactList}\item 
+bool {\bfseries operator==} (const \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}} \&p\+\_\+produit) const
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe dérivée de la classe produit. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcommerce_1_1Electronique_a133e4df76c2d11f080f1ef33375a7d87}\label{classcommerce_1_1Electronique_a133e4df76c2d11f080f1ef33375a7d87} 
+\index{commerce::Electronique@{commerce::Electronique}!Electronique@{Electronique}}
+\index{Electronique@{Electronique}!commerce::Electronique@{commerce::Electronique}}
+\doxysubsubsection{\texorpdfstring{Electronique()}{Electronique()}}
+{\footnotesize\ttfamily commerce\+::\+Electronique\+::\+Electronique (\begin{DoxyParamCaption}\item[{double}]{p\+\_\+prix,  }\item[{const std\+::string \&}]{p\+\_\+code,  }\item[{const std\+::string \&}]{p\+\_\+description,  }\item[{int}]{p\+\_\+garantie\+Mois,  }\item[{bool}]{p\+\_\+est\+Reconditionne }\end{DoxyParamCaption})}
+
+
+
+Constructeur avec paramètres Initialisation de l\textquotesingle{}objet selon la valeur reçu en paramètre. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em int} & m\+\_\+garantie\+Mois, durée de la garantie du produit. \\
+\hline
+{\em bool} & m\+\_\+est\+Reconditionne, l\textquotesingle{}état du produit. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+p\+\_\+garantie\+Mois doit etre supérieur ou égale à 0. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Vérification de l\textquotesingle{}attribut m\+\_\+garantie\+Mois s\textquotesingle{}il contient la durée de la garantie du produit. 
+
+Vérification de l\textquotesingle{}attribut m\+\_\+est\+Reconditionne s\textquotesingle{}il contient l\textquotesingle{}état du produit. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcommerce_1_1Electronique_ae311937cf7e2c4053469f670cb9693f3}\label{classcommerce_1_1Electronique_ae311937cf7e2c4053469f670cb9693f3} 
+\index{commerce::Electronique@{commerce::Electronique}!clone@{clone}}
+\index{clone@{clone}!commerce::Electronique@{commerce::Electronique}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily unique\+\_\+ptr$<$ \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}} $>$ commerce\+::\+Electronique\+::clone (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Crée une copie polymorphique de l\textquotesingle{}objet. ~\newline
+ Cette méthode virtuelle permet de cloner un objet sans connaître son type exact à la compilation. Elle est utilisée pour créer une copie profonde de l\textquotesingle{}objet, en allouant de la mémoire pour le nouveau clone. 
+
+\begin{DoxyReturn}{Returns}
+Un pointeur unique vers la copie de l\textquotesingle{}objet. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classcommerce_1_1Produit}{commerce\+::\+Produit}}.
+
+\Hypertarget{classcommerce_1_1Electronique_a7acc9e3c6133eaffa9a6b6bd1e8f81ae}\label{classcommerce_1_1Electronique_a7acc9e3c6133eaffa9a6b6bd1e8f81ae} 
+\index{commerce::Electronique@{commerce::Electronique}!reqEstReconditionne@{reqEstReconditionne}}
+\index{reqEstReconditionne@{reqEstReconditionne}!commerce::Electronique@{commerce::Electronique}}
+\doxysubsubsection{\texorpdfstring{reqEstReconditionne()}{reqEstReconditionne()}}
+{\footnotesize\ttfamily bool commerce\+::\+Electronique\+::req\+Est\+Reconditionne (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+fonction accesseur récupérant le booleen true ou false. 
+
+\begin{DoxyReturn}{Returns}
+m\+\_\+est\+Reconditionne, l\textquotesingle{}état du produit. 
+\end{DoxyReturn}
+\Hypertarget{classcommerce_1_1Electronique_a1d5f0c486f22836c7401de57216461d2}\label{classcommerce_1_1Electronique_a1d5f0c486f22836c7401de57216461d2} 
+\index{commerce::Electronique@{commerce::Electronique}!reqGarantieMois@{reqGarantieMois}}
+\index{reqGarantieMois@{reqGarantieMois}!commerce::Electronique@{commerce::Electronique}}
+\doxysubsubsection{\texorpdfstring{reqGarantieMois()}{reqGarantieMois()}}
+{\footnotesize\ttfamily int commerce\+::\+Electronique\+::req\+Garantie\+Mois (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+fonction accesseur récupérant la durée de la garantie. 
+
+\begin{DoxyReturn}{Returns}
+m\+\_\+garantie\+Mois, la durée de la garantie du produit. 
+\end{DoxyReturn}
+\Hypertarget{classcommerce_1_1Electronique_a4b7751292961daeab7dfd58a65e09db6}\label{classcommerce_1_1Electronique_a4b7751292961daeab7dfd58a65e09db6} 
+\index{commerce::Electronique@{commerce::Electronique}!reqProduitFormate@{reqProduitFormate}}
+\index{reqProduitFormate@{reqProduitFormate}!commerce::Electronique@{commerce::Electronique}}
+\doxysubsubsection{\texorpdfstring{reqProduitFormate()}{reqProduitFormate()}}
+{\footnotesize\ttfamily string commerce\+::\+Electronique\+::req\+Produit\+Formate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+méthode retournant les informations formatées sur le produit. 
+
+\begin{DoxyReturn}{Returns}
+un objet string contenant les informations formatées. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classcommerce_1_1Produit_a3b6ad768cd6cb56222793d22ba63012c}{commerce\+::\+Produit}}.
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcommerce_1_1Electronique_a4b7751292961daeab7dfd58a65e09db6_cgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Electronique.\+h\item 
+Electronique.\+cpp\end{DoxyCompactItemize}

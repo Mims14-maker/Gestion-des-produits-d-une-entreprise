@@ -1,0 +1,214 @@
+\doxysection{commerce\+::Produit Class Reference}
+\hypertarget{classcommerce_1_1Produit}{}\label{classcommerce_1_1Produit}\index{commerce::Produit@{commerce::Produit}}
+
+
+Classe de base.  
+
+
+
+
+{\ttfamily \#include $<$Produit.\+h$>$}
+
+
+
+Inheritance diagram for commerce\+::Produit\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcommerce_1_1Produit__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcommerce_1_1Produit_afb6e81806efc04678eb337d6e1e8aa5b}{Produit}} (double p\+\_\+prix, const std \+::string \&p\+\_\+code, const std\+::string \&p\+\_\+description)
+\begin{DoxyCompactList}\small\item\em Constructeur de la classe \doxylink{classcommerce_1_1Produit}{Produit}. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classcommerce_1_1Produit_a380d3c93962ac8444e40aca8131cc138}{req\+Prix}} () const
+\begin{DoxyCompactList}\small\item\em fonction accesseur récupérant le prix. \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{classcommerce_1_1Produit_a4d05b881cc599e8474e355695deb2e41}{req\+Code}} () const
+\begin{DoxyCompactList}\small\item\em fonction accesseur récupérant le code. \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{classcommerce_1_1Produit_a865c71f5d5981de4dd8309c368cb93df}{req\+Description}} () const
+\begin{DoxyCompactList}\small\item\em fonction accesseur récupérant la description. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcommerce_1_1Produit_a9af5d619bdbbb034c3050fd77e371ca2}{asg\+Prix}} (double p\+\_\+prix)
+\begin{DoxyCompactList}\small\item\em Modification du prix avec le nouvel prix reçu en paramètre. \end{DoxyCompactList}\item 
+\Hypertarget{classcommerce_1_1Produit_a02bd4ceddddfac70b9d814e197fb909b}\label{classcommerce_1_1Produit_a02bd4ceddddfac70b9d814e197fb909b} 
+bool {\bfseries operator==} (const \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}} \&p\+\_\+produit) const
+\item 
+virtual std\+::string \mbox{\hyperlink{classcommerce_1_1Produit_a3b6ad768cd6cb56222793d22ba63012c}{req\+Produit\+Formate}} () const =0
+\begin{DoxyCompactList}\small\item\em méthode retournant les informations formatées sur le produit. \end{DoxyCompactList}\item 
+virtual std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}} $>$ \mbox{\hyperlink{classcommerce_1_1Produit_a04ddb37036cfcc40c4a23439d77d4459}{clone}} () const =0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe de base. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcommerce_1_1Produit_afb6e81806efc04678eb337d6e1e8aa5b}\label{classcommerce_1_1Produit_afb6e81806efc04678eb337d6e1e8aa5b} 
+\index{commerce::Produit@{commerce::Produit}!Produit@{Produit}}
+\index{Produit@{Produit}!commerce::Produit@{commerce::Produit}}
+\doxysubsubsection{\texorpdfstring{Produit()}{Produit()}}
+{\footnotesize\ttfamily commerce\+::\+Produit\+::\+Produit (\begin{DoxyParamCaption}\item[{double}]{p\+\_\+prix,  }\item[{const std \+::string \&}]{p\+\_\+code,  }\item[{const std\+::string \&}]{p\+\_\+description }\end{DoxyParamCaption})}
+
+
+
+Constructeur de la classe \doxylink{classcommerce_1_1Produit}{Produit}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em m\+\_\+prix,prix} & du produit. \\
+\hline
+{\em m\+\_\+code,code} & du produit. \\
+\hline
+{\em m\+\_\+description,description} & du produit. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+p\+\_\+prix le prix doit être \texorpdfstring{$>$}{>}=0. 
+
+p\+\_\+description la description ne doit pas être vide. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Vérification de l\textquotesingle{}attribut m\+\_\+prix s\textquotesingle{}il contient le prix du produit. 
+
+Vérification de l\textquotesingle{}attribut m\+\_\+code s\textquotesingle{}il contient le code du produit. 
+
+Vérification de l\textquotesingle{}attribut m\+\_\+description s\textquotesingle{}il contient la description courante. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcommerce_1_1Produit_a9af5d619bdbbb034c3050fd77e371ca2}\label{classcommerce_1_1Produit_a9af5d619bdbbb034c3050fd77e371ca2} 
+\index{commerce::Produit@{commerce::Produit}!asgPrix@{asgPrix}}
+\index{asgPrix@{asgPrix}!commerce::Produit@{commerce::Produit}}
+\doxysubsubsection{\texorpdfstring{asgPrix()}{asgPrix()}}
+{\footnotesize\ttfamily void commerce\+::\+Produit\+::asg\+Prix (\begin{DoxyParamCaption}\item[{double}]{p\+\_\+prix }\end{DoxyParamCaption})}
+
+
+
+Modification du prix avec le nouvel prix reçu en paramètre. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in}}  & {\em p\+\_\+prix,le} & nouvel prix . \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+p\+\_\+prix ne doit pas être inférieur à 0. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Vérification de l\textquotesingle{}attribut m\+\_\+prix s\textquotesingle{}il contient le nouveau prix. 
+\end{DoxyPostcond}
+\Hypertarget{classcommerce_1_1Produit_a04ddb37036cfcc40c4a23439d77d4459}\label{classcommerce_1_1Produit_a04ddb37036cfcc40c4a23439d77d4459} 
+\index{commerce::Produit@{commerce::Produit}!clone@{clone}}
+\index{clone@{clone}!commerce::Produit@{commerce::Produit}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily virtual std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}} $>$ commerce\+::\+Produit\+::clone (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classcommerce_1_1Electronique_ae311937cf7e2c4053469f670cb9693f3}{commerce\+::\+Electronique}}, and \mbox{\hyperlink{classcommerce_1_1Vetement_ad057c79607d925bc065c807f319b6c88}{commerce\+::\+Vetement}}.
+
+\Hypertarget{classcommerce_1_1Produit_a4d05b881cc599e8474e355695deb2e41}\label{classcommerce_1_1Produit_a4d05b881cc599e8474e355695deb2e41} 
+\index{commerce::Produit@{commerce::Produit}!reqCode@{reqCode}}
+\index{reqCode@{reqCode}!commerce::Produit@{commerce::Produit}}
+\doxysubsubsection{\texorpdfstring{reqCode()}{reqCode()}}
+{\footnotesize\ttfamily const string \& commerce\+::\+Produit\+::req\+Code (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+fonction accesseur récupérant le code. 
+
+\begin{DoxyReturn}{Returns}
+m\+\_\+code, le code du produit. 
+\end{DoxyReturn}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcommerce_1_1Produit_a4d05b881cc599e8474e355695deb2e41_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classcommerce_1_1Produit_a865c71f5d5981de4dd8309c368cb93df}\label{classcommerce_1_1Produit_a865c71f5d5981de4dd8309c368cb93df} 
+\index{commerce::Produit@{commerce::Produit}!reqDescription@{reqDescription}}
+\index{reqDescription@{reqDescription}!commerce::Produit@{commerce::Produit}}
+\doxysubsubsection{\texorpdfstring{reqDescription()}{reqDescription()}}
+{\footnotesize\ttfamily const string \& commerce\+::\+Produit\+::req\+Description (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+fonction accesseur récupérant la description. 
+
+\begin{DoxyReturn}{Returns}
+m\+\_\+description, la description. 
+\end{DoxyReturn}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcommerce_1_1Produit_a865c71f5d5981de4dd8309c368cb93df_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classcommerce_1_1Produit_a380d3c93962ac8444e40aca8131cc138}\label{classcommerce_1_1Produit_a380d3c93962ac8444e40aca8131cc138} 
+\index{commerce::Produit@{commerce::Produit}!reqPrix@{reqPrix}}
+\index{reqPrix@{reqPrix}!commerce::Produit@{commerce::Produit}}
+\doxysubsubsection{\texorpdfstring{reqPrix()}{reqPrix()}}
+{\footnotesize\ttfamily double commerce\+::\+Produit\+::req\+Prix (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+fonction accesseur récupérant le prix. 
+
+\begin{DoxyReturn}{Returns}
+m\+\_\+prix, le prix du produit. 
+\end{DoxyReturn}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcommerce_1_1Produit_a380d3c93962ac8444e40aca8131cc138_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classcommerce_1_1Produit_a3b6ad768cd6cb56222793d22ba63012c}\label{classcommerce_1_1Produit_a3b6ad768cd6cb56222793d22ba63012c} 
+\index{commerce::Produit@{commerce::Produit}!reqProduitFormate@{reqProduitFormate}}
+\index{reqProduitFormate@{reqProduitFormate}!commerce::Produit@{commerce::Produit}}
+\doxysubsubsection{\texorpdfstring{reqProduitFormate()}{reqProduitFormate()}}
+{\footnotesize\ttfamily string commerce\+::\+Produit\+::req\+Produit\+Formate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+méthode retournant les informations formatées sur le produit. 
+
+\begin{DoxyReturn}{Returns}
+un objet string contenant les informations formatées. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classcommerce_1_1Electronique_a4b7751292961daeab7dfd58a65e09db6}{commerce\+::\+Electronique}}, \mbox{\hyperlink{classcommerce_1_1Vetement_af6787ec88f444ee399d6357737247ff2}{commerce\+::\+Vetement}}, and \mbox{\hyperlink{classProduitTest_a1531ea8802f1120b5663eff9a4b18c9e}{Produit\+Test}}.
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=346pt]{classcommerce_1_1Produit_a3b6ad768cd6cb56222793d22ba63012c_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcommerce_1_1Produit_a3b6ad768cd6cb56222793d22ba63012c_icgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Produit.\+h\item 
+Produit.\+cpp\end{DoxyCompactItemize}

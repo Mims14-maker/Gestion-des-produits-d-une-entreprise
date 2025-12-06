@@ -1,0 +1,58 @@
+\doxysection{Produit.\+h}
+\hypertarget{Produit_8h_source}{}\label{Produit_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00002\ \textcolor{comment}{\ *\ Click\ nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-\/default.txt\ to\ change\ this\ license}}
+\DoxyCodeLine{00003\ \textcolor{comment}{\ *\ Click\ nbfs://nbhost/SystemFileSystem/Templates/cppFiles/class.h\ to\ edit\ this\ template}}
+\DoxyCodeLine{00004\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{comment}{/*\ }}
+\DoxyCodeLine{00007\ \textcolor{comment}{\ *\ File:\ \ \ Produit.h}}
+\DoxyCodeLine{00008\ \textcolor{comment}{\ *\ Author:\ etudiant}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *\ Created\ on\ 3\ octobre\ 2025,\ 23\ h\ 50}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#ifndef\ PRODUIT\_H}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#define\ PRODUIT\_H}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#include\ "{}validationFormat.h"{}}}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{namespace\ }commerce}
+\DoxyCodeLine{00020\ \{}
+\DoxyCodeLine{00021\ \ \ }
+\DoxyCodeLine{00026\ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcommerce_1_1Produit}{Produit}}}
+\DoxyCodeLine{00027\ \ \ \{}
+\DoxyCodeLine{00028\ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00029\ \ \ \ \ \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}}\ (\textcolor{keywordtype}{double}\ p\_prix,\ \textcolor{keyword}{const}\ std\ ::string\&\ p\_code,\textcolor{keyword}{const}\ std::string\&\ p\_description);\ \ \ \ \ \ \ }
+\DoxyCodeLine{00030\ \ \ \ \ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{comment}{//Accesseurs}}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classcommerce_1_1Produit_a380d3c93962ac8444e40aca8131cc138}{reqPrix}}\ ()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classcommerce_1_1Produit_a4d05b881cc599e8474e355695deb2e41}{reqCode}}\ ()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classcommerce_1_1Produit_a865c71f5d5981de4dd8309c368cb93df}{reqDescription}}\ ()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00035\ \ \ \ \ }
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{comment}{//Mutateurs}}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcommerce_1_1Produit_a9af5d619bdbbb034c3050fd77e371ca2}{asgPrix}}\ (\textcolor{keywordtype}{double}\ p\_prix);}
+\DoxyCodeLine{00038\ \ \ \ \ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{comment}{//Opérateur\ de\ compraison\ d'égalité}}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{bool}\ operator==\ (\textcolor{keyword}{const}\ \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}}\&\ p\_produit)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00041\ \ \ \ \ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keyword}{virtual}\ std::string\ \mbox{\hyperlink{classcommerce_1_1Produit_a3b6ad768cd6cb56222793d22ba63012c}{reqProduitFormate}}()\ \ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keyword}{virtual}\ std::unique\_ptr<Produit>\ clone()\ \ \textcolor{keyword}{const}\ =\ 0;\ }
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{classcommerce_1_1Produit}{\string~Produit}}\ ()\ \{\};}
+\DoxyCodeLine{00045\ \ \ \ \ }
+\DoxyCodeLine{00046\ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{double}\ m\_prix;}
+\DoxyCodeLine{00048\ \ \ \ \ std::\ string\ m\_code;}
+\DoxyCodeLine{00049\ \ \ \ \ std::string\ m\_description;}
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keywordtype}{void}\ verifieInvariant()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00051\ \ \ \};}
+\DoxyCodeLine{00052\ \ \ }
+\DoxyCodeLine{00053\ \}\ \textcolor{comment}{/*\ namespace\ commerce\ */}}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00056\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ PRODUIT\_H\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00057\ }
+
+\end{DoxyCode}

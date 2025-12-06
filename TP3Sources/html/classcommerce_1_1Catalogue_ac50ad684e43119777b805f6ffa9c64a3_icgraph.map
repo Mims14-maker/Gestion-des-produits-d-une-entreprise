@@ -1,0 +1,5 @@
+<map id="commerce::Catalogue::reqNom" name="commerce::Catalogue::reqNom">
+<area shape="rect" id="Node000001" title="fonction accesseur récupérant le nom du catalogue." alt="" coords="224,5,389,45"/>
+<area shape="rect" id="Node000002" href="$classcommerce_1_1Catalogue.html#a1fb463c91928b287cc28686c84228cb3" title="méthode retournant les informations formatées du catalogue." alt="" coords="5,5,176,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,28,176,28,176,23,210,23"/>
+</map>

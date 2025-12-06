@@ -1,0 +1,61 @@
+\doxysection{Catalogue.\+h}
+\hypertarget{Catalogue_8h_source}{}\label{Catalogue_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00002\ \textcolor{comment}{\ *\ Click\ nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-\/default.txt\ to\ change\ this\ license}}
+\DoxyCodeLine{00003\ \textcolor{comment}{\ *\ Click\ nbfs://nbhost/SystemFileSystem/Templates/cppFiles/class.h\ to\ edit\ this\ template}}
+\DoxyCodeLine{00004\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{comment}{/*\ }}
+\DoxyCodeLine{00007\ \textcolor{comment}{\ *\ File:\ \ \ Catalogue.h}}
+\DoxyCodeLine{00008\ \textcolor{comment}{\ *\ Author:\ etudiant}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *\ Created\ on\ 3\ octobre\ 2025,\ 23\ h\ 52}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Date_8h}{Date.h}}"{}}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ "{}Produit.h"{}}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{ContratException_8h}{ContratException.h}}"{}}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ "{}validationFormat.h"{}}}
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#include\ "{}Vetement.h"{}}}
+\DoxyCodeLine{00018\ \textcolor{preprocessor}{\#include\ "{}Electronique.h"{}}}
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#ifndef\ CATALOGUE\_H}}
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#define\ CATALOGUE\_H}}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \textcolor{keyword}{namespace\ }commerce}
+\DoxyCodeLine{00025\ \{}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}}}
+\DoxyCodeLine{00028\ \ \ \{}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}}\ (\textcolor{keyword}{const}\ std::string\&\ p\_nom,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classutil_1_1Date}{util::Date}}\&\ p\_dateDerniereMiseAJour);}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ }
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}}\ (\textcolor{keyword}{const}\ \mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}}\&\ p\_catalogue);}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}}\&\ \mbox{\hyperlink{classcommerce_1_1Catalogue_a664a4b9bce70252825bbd57bd61625c8}{operator\ =\ }}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}}\&\ p\_Catalogue);}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ }
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcommerce_1_1Catalogue_a3205aa919c4b5434fdb7b74165e4d7ad}{ajouterProduit}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}}\&\ p\_nouveauProduit);}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{classcommerce_1_1Catalogue_af4cb2846e86bfe351538b6045cda2547}{reqNombreProduits}}\ ()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcommerce_1_1Catalogue_ad9dd3d6a838a326b15699135a2429ef3}{asgDateDerniereMiseAJour}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classutil_1_1Date}{util::Date}}\&\ p\_dateDerniereMiseAJour);}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ }
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classcommerce_1_1Catalogue_ac50ad684e43119777b805f6ffa9c64a3}{reqNom}}\ ()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classutil_1_1Date}{util::Date}}\&\ \mbox{\hyperlink{classcommerce_1_1Catalogue_a90fb52991c6507f5ce90ac2d5d4df690}{reqDateDerniereMiseAJour}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ }
+\DoxyCodeLine{00042\ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classcommerce_1_1Catalogue_a1fb463c91928b287cc28686c84228cb3}{reqCatalogueFormate}}\ ()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ }
+\DoxyCodeLine{00044\ \ \ \ \ \ \ }
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ std::string\ m\_nom;\ \ }
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \mbox{\hyperlink{classutil_1_1Date}{util::Date}}\ m\_dateDerniereMiseAJour;}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ std::vector<std::unique\_ptr<Produit>>\ m\_produits;}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ verifieInvariant\ ()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ \ \ \};}
+\DoxyCodeLine{00053\ \}}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{/*\ CATALOGUE\_H\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00056\ }
+
+\end{DoxyCode}

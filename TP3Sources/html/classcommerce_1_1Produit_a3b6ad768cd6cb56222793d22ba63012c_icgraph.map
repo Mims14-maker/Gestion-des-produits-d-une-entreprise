@@ -1,0 +1,7 @@
+<map id="commerce::Produit::reqProduitFormate" name="commerce::Produit::reqProduitFormate">
+<area shape="rect" id="Node000001" title="méthode retournant les informations formatées sur le produit." alt="" coords="233,37,387,77"/>
+<area shape="rect" id="Node000002" href="$classcommerce_1_1Electronique.html#a4b7751292961daeab7dfd58a65e09db6" title="méthode retournant les informations formatées sur le produit." alt="" coords="5,5,185,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,47,185,41,186,36,220,41"/>
+<area shape="rect" id="Node000003" href="$classcommerce_1_1Vetement.html#af6787ec88f444ee399d6357737247ff2" title="méthode retournant les informations formatées sur le produit." alt="" coords="14,69,177,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="220,73,177,80,176,75,219,68"/>
+</map>

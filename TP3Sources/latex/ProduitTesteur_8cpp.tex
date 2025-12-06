@@ -1,0 +1,78 @@
+\doxysection{tests/\+Produit\+Testeur.cpp File Reference}
+\hypertarget{ProduitTesteur_8cpp}{}\label{ProduitTesteur_8cpp}\index{tests/ProduitTesteur.cpp@{tests/ProduitTesteur.cpp}}
+
+
+Implémentation de la classe de base abstraite Produit. Note\+: aucune définition de la méthode virtuelle pure.  
+
+
+{\ttfamily \#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$gtest/gtest.\+h$>$}\newline
+{\ttfamily \#include "{}Date.\+h"{}}\newline
+{\ttfamily \#include "{}Contrat\+Exception.\+h"{}}\newline
+{\ttfamily \#include "{}Produit.\+h"{}}\newline
+Include dependency graph for Produit\+Testeur.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{ProduitTesteur_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classProduitTest}{Produit\+Test}}
+\begin{DoxyCompactList}\small\item\em Classe de test permettant de tester la classe abstraite Produit. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classProduitTesteur}{Produit\+Testeur}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{ProduitTesteur_8cpp_adbf37bedb5b40a8e053076721d84b2d9}\label{ProduitTesteur_8cpp_adbf37bedb5b40a8e053076721d84b2d9} 
+{\bfseries TEST} (\mbox{\hyperlink{classProduitTest}{Produit\+Test}}, Constructeur\+Valide)
+\item 
+\Hypertarget{ProduitTesteur_8cpp_a2714487494159b66e5f5652e517c9bb0}\label{ProduitTesteur_8cpp_a2714487494159b66e5f5652e517c9bb0} 
+{\bfseries TEST} (\mbox{\hyperlink{classProduitTest}{Produit\+Test}}, Constructeur\+Prix\+Invalide)
+\item 
+\Hypertarget{ProduitTesteur_8cpp_a1cfcf9fc012eb2813f9d0d663b27354f}\label{ProduitTesteur_8cpp_a1cfcf9fc012eb2813f9d0d663b27354f} 
+{\bfseries TEST} (\mbox{\hyperlink{classProduitTest}{Produit\+Test}}, Constructeur\+Description\+Invalide)
+\item 
+\Hypertarget{ProduitTesteur_8cpp_ac7415972a033d79b29941d6d5fea3390}\label{ProduitTesteur_8cpp_ac7415972a033d79b29941d6d5fea3390} 
+{\bfseries TEST} (\mbox{\hyperlink{classProduitTest}{Produit\+Test}}, Constructeur\+Code\+Invalide)
+\item 
+\Hypertarget{ProduitTesteur_8cpp_a9063fa29afab7ed6bc5a4dc61eeb25a0}\label{ProduitTesteur_8cpp_a9063fa29afab7ed6bc5a4dc61eeb25a0} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classProduitTesteur}{Produit\+Testeur}}, req\+Produit\+Formate)
+\begin{DoxyCompactList}\small\item\em Test de la méthode virtual std\+::string req\+Produit\+Formate() const = 0; cas valide vérifier le retour des informations sur l\textquotesingle{}objet formaté cas invalide Aucun. \end{DoxyCompactList}\item 
+\Hypertarget{ProduitTesteur_8cpp_a009e8ab5f9ed6c39baffc39ad73cde5c}\label{ProduitTesteur_8cpp_a009e8ab5f9ed6c39baffc39ad73cde5c} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classProduitTesteur}{Produit\+Testeur}}, req\+Prix)
+\begin{DoxyCompactList}\small\item\em Test de la méthode req\+Prix() Cas valide\+: vérifier le retour du prix Cas invalide\+: aucun. \end{DoxyCompactList}\item 
+\Hypertarget{ProduitTesteur_8cpp_ac111eae4cfc0e1f877394dd0f84ee802}\label{ProduitTesteur_8cpp_ac111eae4cfc0e1f877394dd0f84ee802} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classProduitTesteur}{Produit\+Testeur}}, req\+Code)
+\begin{DoxyCompactList}\small\item\em Test de la méthode req\+Code() Cas valide\+: vérifier le retour du code Cas invalide\+: aucun. \end{DoxyCompactList}\item 
+\Hypertarget{ProduitTesteur_8cpp_a7412e9d78371bbb74916704bfc4c7fd1}\label{ProduitTesteur_8cpp_a7412e9d78371bbb74916704bfc4c7fd1} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classProduitTesteur}{Produit\+Testeur}}, req\+Description)
+\begin{DoxyCompactList}\small\item\em Test de la méthode req\+Description() Cas valide\+: vérifier le retour de la description Cas invalide\+: aucun. \end{DoxyCompactList}\item 
+\Hypertarget{ProduitTesteur_8cpp_afdf6b0d532b283a69d20b27e41b6354a}\label{ProduitTesteur_8cpp_afdf6b0d532b283a69d20b27e41b6354a} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classProduitTesteur}{Produit\+Testeur}}, ajuster\+Prix\+Valide)
+\begin{DoxyCompactList}\small\item\em Test de la méthode asg\+Prix() Cas valide\+: ajuste le prix d\textquotesingle{}une valeur positive ou nulle Cas invalide\+: ajuster le prix d\textquotesingle{}une valeur négative. \end{DoxyCompactList}\item 
+\Hypertarget{ProduitTesteur_8cpp_a292ff637a8b9140306ea9faf67c7efd0}\label{ProduitTesteur_8cpp_a292ff637a8b9140306ea9faf67c7efd0} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classProduitTesteur}{Produit\+Testeur}}, ajuster\+Prix\+Invalide)
+\item 
+\Hypertarget{ProduitTesteur_8cpp_a44625a062261571184a7e3c6a46d54e2}\label{ProduitTesteur_8cpp_a44625a062261571184a7e3c6a46d54e2} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classProduitTesteur}{Produit\+Testeur}}, operateur\+Egal\+Vrai)
+\begin{DoxyCompactList}\small\item\em Test de l\textquotesingle{}opérateur = Cas valide\+: comparaison entre deux produits. \end{DoxyCompactList}\item 
+\Hypertarget{ProduitTesteur_8cpp_a65050c1bdfe0f852e14ae949e46a72d5}\label{ProduitTesteur_8cpp_a65050c1bdfe0f852e14ae949e46a72d5} 
+{\bfseries TEST\+\_\+F} (\mbox{\hyperlink{classProduitTesteur}{Produit\+Testeur}}, operateur\+Egal\+Faux)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implémentation de la classe de base abstraite Produit. Note\+: aucune définition de la méthode virtuelle pure. 
+
+\begin{DoxyAuthor}{Author}
+Kate Manuella Korgho 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+0.\+1 
+\end{DoxyVersion}

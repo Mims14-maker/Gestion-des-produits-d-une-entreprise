@@ -1,0 +1,180 @@
+\doxysection{commerce\+::Catalogue Class Reference}
+\hypertarget{classcommerce_1_1Catalogue}{}\label{classcommerce_1_1Catalogue}\index{commerce::Catalogue@{commerce::Catalogue}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classcommerce_1_1Catalogue_a5e81c171f8a40423c0ccc31ab4cd5275}\label{classcommerce_1_1Catalogue_a5e81c171f8a40423c0ccc31ab4cd5275} 
+{\bfseries Catalogue} (const std\+::string \&p\+\_\+nom, const \mbox{\hyperlink{classutil_1_1Date}{util\+::\+Date}} \&p\+\_\+date\+Derniere\+Mise\+AJour)
+\item 
+\mbox{\hyperlink{classcommerce_1_1Catalogue_ab6de97b668067e24bb5d9f08ea78490a}{Catalogue}} (const \mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}} \&p\+\_\+catalogue)
+\begin{DoxyCompactList}\small\item\em Constructeur copie d\textquotesingle{}un catalogue . \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}} \& \mbox{\hyperlink{classcommerce_1_1Catalogue_a664a4b9bce70252825bbd57bd61625c8}{operator=}} (const \mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}} \&p\+\_\+\+Catalogue)
+\begin{DoxyCompactList}\small\item\em Opérateur d\textquotesingle{}assignation, assigne le catalogue p\+\_\+catalogue au catalogue, objet courant this. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcommerce_1_1Catalogue_a3205aa919c4b5434fdb7b74165e4d7ad}{ajouter\+Produit}} (const \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}} \&p\+\_\+nouveau\+Produit)
+\begin{DoxyCompactList}\small\item\em Ajoute un nouveau produit dans le pointeur intelligent. \end{DoxyCompactList}\item 
+size\+\_\+t \mbox{\hyperlink{classcommerce_1_1Catalogue_af4cb2846e86bfe351538b6045cda2547}{req\+Nombre\+Produits}} () const
+\begin{DoxyCompactList}\small\item\em fonction accesseur récupérant le nombre de produits contenu dans le catalogue \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcommerce_1_1Catalogue_ad9dd3d6a838a326b15699135a2429ef3}{asg\+Date\+Derniere\+Mise\+AJour}} (const \mbox{\hyperlink{classutil_1_1Date}{util\+::\+Date}} \&p\+\_\+date\+Derniere\+Mise\+AJour)
+\begin{DoxyCompactList}\small\item\em Modification de la date de la derniere mise a jour avec la date du systeme. \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{classcommerce_1_1Catalogue_ac50ad684e43119777b805f6ffa9c64a3}{req\+Nom}} () const
+\begin{DoxyCompactList}\small\item\em fonction accesseur récupérant le nom du catalogue. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classutil_1_1Date}{util\+::\+Date}} \& \mbox{\hyperlink{classcommerce_1_1Catalogue_a90fb52991c6507f5ce90ac2d5d4df690}{req\+Date\+Derniere\+Mise\+AJour}} () const
+\begin{DoxyCompactList}\small\item\em fonction accesseur récupérant la date de la derniere mise a jour. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classcommerce_1_1Catalogue_a1fb463c91928b287cc28686c84228cb3}{req\+Catalogue\+Formate}} () const
+\begin{DoxyCompactList}\small\item\em méthode retournant les informations formatées du catalogue. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcommerce_1_1Catalogue_ab6de97b668067e24bb5d9f08ea78490a}\label{classcommerce_1_1Catalogue_ab6de97b668067e24bb5d9f08ea78490a} 
+\index{commerce::Catalogue@{commerce::Catalogue}!Catalogue@{Catalogue}}
+\index{Catalogue@{Catalogue}!commerce::Catalogue@{commerce::Catalogue}}
+\doxysubsubsection{\texorpdfstring{Catalogue()}{Catalogue()}}
+{\footnotesize\ttfamily commerce\+::\+Catalogue\+::\+Catalogue (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}} \&}]{p\+\_\+catalogue }\end{DoxyParamCaption})}
+
+
+
+Constructeur copie d\textquotesingle{}un catalogue . 
+
+
+\begin{DoxyParams}{Parameters}
+{\em p\+\_\+catalogue,le} & catalogue qu\textquotesingle{}on veut copier. \\
+\hline
+\end{DoxyParams}
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcommerce_1_1Catalogue_ab6de97b668067e24bb5d9f08ea78490a_cgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcommerce_1_1Catalogue_a3205aa919c4b5434fdb7b74165e4d7ad}\label{classcommerce_1_1Catalogue_a3205aa919c4b5434fdb7b74165e4d7ad} 
+\index{commerce::Catalogue@{commerce::Catalogue}!ajouterProduit@{ajouterProduit}}
+\index{ajouterProduit@{ajouterProduit}!commerce::Catalogue@{commerce::Catalogue}}
+\doxysubsubsection{\texorpdfstring{ajouterProduit()}{ajouterProduit()}}
+{\footnotesize\ttfamily void commerce\+::\+Catalogue\+::ajouter\+Produit (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classcommerce_1_1Produit}{Produit}} \&}]{p\+\_\+nouveau\+Produit }\end{DoxyParamCaption})}
+
+
+
+Ajoute un nouveau produit dans le pointeur intelligent. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em p\+\_\+nouveau\+Produit,le} & produit a ajouter. \\
+\hline
+\end{DoxyParams}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcommerce_1_1Catalogue_a3205aa919c4b5434fdb7b74165e4d7ad_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classcommerce_1_1Catalogue_ad9dd3d6a838a326b15699135a2429ef3}\label{classcommerce_1_1Catalogue_ad9dd3d6a838a326b15699135a2429ef3} 
+\index{commerce::Catalogue@{commerce::Catalogue}!asgDateDerniereMiseAJour@{asgDateDerniereMiseAJour}}
+\index{asgDateDerniereMiseAJour@{asgDateDerniereMiseAJour}!commerce::Catalogue@{commerce::Catalogue}}
+\doxysubsubsection{\texorpdfstring{asgDateDerniereMiseAJour()}{asgDateDerniereMiseAJour()}}
+{\footnotesize\ttfamily void commerce\+::\+Catalogue\+::asg\+Date\+Derniere\+Mise\+AJour (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classutil_1_1Date}{util\+::\+Date}} \&}]{p\+\_\+date\+Derniere\+Mise\+AJour }\end{DoxyParamCaption})}
+
+
+
+Modification de la date de la derniere mise a jour avec la date du systeme. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em p\+\_\+date\+Derniere\+Mise\+AJour,la} & nouvelle date. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classcommerce_1_1Catalogue_a664a4b9bce70252825bbd57bd61625c8}\label{classcommerce_1_1Catalogue_a664a4b9bce70252825bbd57bd61625c8} 
+\index{commerce::Catalogue@{commerce::Catalogue}!operator=@{operator=}}
+\index{operator=@{operator=}!commerce::Catalogue@{commerce::Catalogue}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}} \& commerce\+::\+Catalogue\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classcommerce_1_1Catalogue}{Catalogue}} \&}]{p\+\_\+catalogue }\end{DoxyParamCaption})}
+
+
+
+Opérateur d\textquotesingle{}assignation, assigne le catalogue p\+\_\+catalogue au catalogue, objet courant this. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em p\+\_\+catalogue} & le catalogue qu\textquotesingle{}on veut cloner. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classcommerce_1_1Catalogue_a1fb463c91928b287cc28686c84228cb3}\label{classcommerce_1_1Catalogue_a1fb463c91928b287cc28686c84228cb3} 
+\index{commerce::Catalogue@{commerce::Catalogue}!reqCatalogueFormate@{reqCatalogueFormate}}
+\index{reqCatalogueFormate@{reqCatalogueFormate}!commerce::Catalogue@{commerce::Catalogue}}
+\doxysubsubsection{\texorpdfstring{reqCatalogueFormate()}{reqCatalogueFormate()}}
+{\footnotesize\ttfamily string commerce\+::\+Catalogue\+::req\+Catalogue\+Formate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+méthode retournant les informations formatées du catalogue. 
+
+\begin{DoxyReturn}{Returns}
+un objet string contenant les informations formatées. 
+\end{DoxyReturn}
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcommerce_1_1Catalogue_a1fb463c91928b287cc28686c84228cb3_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classcommerce_1_1Catalogue_a90fb52991c6507f5ce90ac2d5d4df690}\label{classcommerce_1_1Catalogue_a90fb52991c6507f5ce90ac2d5d4df690} 
+\index{commerce::Catalogue@{commerce::Catalogue}!reqDateDerniereMiseAJour@{reqDateDerniereMiseAJour}}
+\index{reqDateDerniereMiseAJour@{reqDateDerniereMiseAJour}!commerce::Catalogue@{commerce::Catalogue}}
+\doxysubsubsection{\texorpdfstring{reqDateDerniereMiseAJour()}{reqDateDerniereMiseAJour()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{classutil_1_1Date}{Date}} \& commerce\+::\+Catalogue\+::req\+Date\+Derniere\+Mise\+AJour (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+fonction accesseur récupérant la date de la derniere mise a jour. 
+
+\begin{DoxyReturn}{Returns}
+m\+\_\+date\+Derniere\+Mise\+AJour, la date de derniere mise a jour du catalogue. 
+\end{DoxyReturn}
+\Hypertarget{classcommerce_1_1Catalogue_ac50ad684e43119777b805f6ffa9c64a3}\label{classcommerce_1_1Catalogue_ac50ad684e43119777b805f6ffa9c64a3} 
+\index{commerce::Catalogue@{commerce::Catalogue}!reqNom@{reqNom}}
+\index{reqNom@{reqNom}!commerce::Catalogue@{commerce::Catalogue}}
+\doxysubsubsection{\texorpdfstring{reqNom()}{reqNom()}}
+{\footnotesize\ttfamily const string \& commerce\+::\+Catalogue\+::req\+Nom (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+fonction accesseur récupérant le nom du catalogue. 
+
+\begin{DoxyReturn}{Returns}
+m\+\_\+nom, le nom du catalogue. 
+\end{DoxyReturn}
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classcommerce_1_1Catalogue_ac50ad684e43119777b805f6ffa9c64a3_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classcommerce_1_1Catalogue_af4cb2846e86bfe351538b6045cda2547}\label{classcommerce_1_1Catalogue_af4cb2846e86bfe351538b6045cda2547} 
+\index{commerce::Catalogue@{commerce::Catalogue}!reqNombreProduits@{reqNombreProduits}}
+\index{reqNombreProduits@{reqNombreProduits}!commerce::Catalogue@{commerce::Catalogue}}
+\doxysubsubsection{\texorpdfstring{reqNombreProduits()}{reqNombreProduits()}}
+{\footnotesize\ttfamily size\+\_\+t commerce\+::\+Catalogue\+::req\+Nombre\+Produits (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+fonction accesseur récupérant le nombre de produits contenu dans le catalogue 
+
+\begin{DoxyReturn}{Returns}
+la taille du pointeur intelligent m\+\_\+produits qui contient tous les produits (donc le nombre de produits). 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Catalogue.\+h\item 
+Catalogue.\+cpp\end{DoxyCompactItemize}
