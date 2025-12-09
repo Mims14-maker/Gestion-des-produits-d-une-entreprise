@@ -18,6 +18,7 @@
 #include "Electronique.h"
 #include "Vetement.h"
 #include "ContratException.h"
+#include "ProduitException.h"
 #include "Date.h"
 
 /*
@@ -126,19 +127,45 @@ TEST_F(CatalogueTesteur, assignationCopieTousLesAttributs)
     
 }
 
+
+/**
+ * \brief Test de la méthode ProduitEstDejaPresent()
+ *     Cas valide: return true si le code du produit est present
+ *     Cas invalide: Sinon return false
+ */
+TEST_F(CatalogueTesteur, ProduitEstDejaPresent_RetourneVraiSiPresent) 
+{
+    CatalogueTest.ajouterProduit(Casque);
+    ASSERT_TRUE(CatalogueTest.produitEstDejaPresent("PRD-CASQ-58")); 
+}
+
+//Cas invalide
+TEST_F(CatalogueTesteur, ProduitEstDejaPresent_RetourneFauxSiAbsent) 
+{
+    ASSERT_FALSE(CatalogueTest.produitEstDejaPresent("PRD-CASQ-50"));
+}
+
 /**
  * \brief Test de la méthode ajouterProduit()
- *     Cas valide: vérifier le nombre de produit disponible dans le catalogue
- *     Cas invalide: aucun
+ *     Cas valide: vérifier le code du produit est present
+ *     Cas invalide: Produitdejapresent
  */
-TEST_F(CatalogueTesteur, ajouterProduit)
+TEST_F(CatalogueTesteur, ajouterProduitNouveau) 
 {
     CatalogueTest.ajouterProduit(Casque);
     ASSERT_EQ(1, CatalogueTest.reqNombreProduits());
     CatalogueTest.ajouterProduit(Jean);
     ASSERT_EQ(2, CatalogueTest.reqNombreProduits());
-    
 }
+
+//Cas invalide
+TEST_F(CatalogueTesteur, ajouterProduit_ProduitDejaPresent) 
+{
+    CatalogueTest.ajouterProduit(Casque);
+    Electronique Casque2 (89.99, "PRD-CASQ-58", "Casque Bluetooth", 24, true);
+    ASSERT_THROW(CatalogueTest.ajouterProduit(Casque2), ProduitDejaPresentException)<<"Le produit ayant ce code PRD-CASQ-58 existe déjà.";
+}
+
 
 /**
  * \brief Test de la méthode reqNombreProduits()
@@ -184,4 +211,23 @@ TEST_F(CatalogueTesteur, reqCatalogueFormate)
        oss << "non recondiotionné"<<endl;
      }
     ASSERT_EQ(oss.str(), CatalogueTest.reqCatalogueFormate());
+}
+
+/**
+ * \brief Test de la méthode supprimerProduit()
+ *     Cas valide: return true si le code de produit existe deja
+ *     Cas invalide: ProduitAbsentException
+ */
+TEST_F(CatalogueTesteur, SupprimerProduit_ProduitExistant) 
+{
+    CatalogueTest.ajouterProduit(Casque);
+    ASSERT_TRUE(CatalogueTest.produitEstDejaPresent("PRD-CASQ-58"));
+    CatalogueTest.supprimerProduit("PRD-CASQ-58");
+    ASSERT_FALSE(CatalogueTest.produitEstDejaPresent("PRD-CASQ-58"));
+}
+
+
+TEST_F(CatalogueTesteur, SupprimerProduit_ProduitAbsentException) 
+{
+    ASSERT_THROW(CatalogueTest.supprimerProduit("PRD-CASQ-50"), ProduitAbsentException);
 }

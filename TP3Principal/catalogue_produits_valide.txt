@@ -1,5 +1,5 @@
 mon catalogue
-6 12 2025
+8 12 2025
 Electronique,Smartphone Galaxy,499.90,PRD-SMAR-60,24,0
 Vetement,T-shirt coton,19.95,PRD-TSHI-70,M,Blanc
 Electronique,Casque Bluetooth,89.99,PRD-CASQ-58,12,1

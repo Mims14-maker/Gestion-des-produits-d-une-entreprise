@@ -52,26 +52,26 @@ FFLAGS=
 ASFLAGS=
 
 # Link Libraries and Options
-LDLIBSOPTIONS=../TP2Sources/dist/Debug/GNU-Linux/libtp2sources.a
+LDLIBSOPTIONS=../TP3Sources/dist/Debug/GNU-Linux/libtp3sources.a
 
 # Build Targets
 .build-conf: ${BUILD_SUBPROJECTS}
-	"${MAKE}"  -f nbproject/Makefile-${CND_CONF}.mk ${CND_DISTDIR}/${CND_CONF}/${CND_PLATFORM}/tp2principal
+	"${MAKE}"  -f nbproject/Makefile-${CND_CONF}.mk ${CND_DISTDIR}/${CND_CONF}/${CND_PLATFORM}/tp3principal
 
-${CND_DISTDIR}/${CND_CONF}/${CND_PLATFORM}/tp2principal: ../TP2Sources/dist/Debug/GNU-Linux/libtp2sources.a
+${CND_DISTDIR}/${CND_CONF}/${CND_PLATFORM}/tp3principal: ../TP3Sources/dist/Debug/GNU-Linux/libtp3sources.a
 
-${CND_DISTDIR}/${CND_CONF}/${CND_PLATFORM}/tp2principal: ${OBJECTFILES}
+${CND_DISTDIR}/${CND_CONF}/${CND_PLATFORM}/tp3principal: ${OBJECTFILES}
 	${MKDIR} -p ${CND_DISTDIR}/${CND_CONF}/${CND_PLATFORM}
-	${LINK.cc} -o ${CND_DISTDIR}/${CND_CONF}/${CND_PLATFORM}/tp2principal ${OBJECTFILES} ${LDLIBSOPTIONS}
+	${LINK.cc} -o ${CND_DISTDIR}/${CND_CONF}/${CND_PLATFORM}/tp3principal ${OBJECTFILES} ${LDLIBSOPTIONS}
 
 ${OBJECTDIR}/gestionCatalogue.o: gestionCatalogue.cpp
 	${MKDIR} -p ${OBJECTDIR}
 	${RM} "$@.d"
-	$(COMPILE.cc) -g -I../TP2Sources -MMD -MP -MF "$@.d" -o ${OBJECTDIR}/gestionCatalogue.o gestionCatalogue.cpp
+	$(COMPILE.cc) -g -I../TP3Sources -MMD -MP -MF "$@.d" -o ${OBJECTDIR}/gestionCatalogue.o gestionCatalogue.cpp
 
 # Subprojects
 .build-subprojects:
-	cd ../TP2Sources && ${MAKE}  -f Makefile CONF=Debug
+	cd ../TP3Sources && ${MAKE}  -f Makefile CONF=Debug
 
 # Clean Targets
 .clean-conf: ${CLEAN_SUBPROJECTS}
@@ -79,7 +79,7 @@ ${OBJECTDIR}/gestionCatalogue.o: gestionCatalogue.cpp
 
 # Subprojects
 .clean-subprojects:
-	cd ../TP2Sources && ${MAKE}  -f Makefile CONF=Debug clean
+	cd ../TP3Sources && ${MAKE}  -f Makefile CONF=Debug clean
 
 # Enable dependency checking
 .dep.inc: .depcheck-impl

@@ -3,13 +3,13 @@
     <type>org.netbeans.modules.cnd.makeproject</type>
     <configuration>
         <data xmlns="http://www.netbeans.org/ns/make-project/1">
-            <name>TP2Principal</name>
+            <name>TP3Principal</name>
             <c-extensions/>
             <cpp-extensions>cpp</cpp-extensions>
             <header-extensions/>
             <sourceEncoding>UTF-8</sourceEncoding>
             <make-dep-projects>
-                <make-dep-project>../TP2Sources</make-dep-project>
+                <make-dep-project>../TP3Sources</make-dep-project>
             </make-dep-projects>
             <sourceRootList/>
             <confList>

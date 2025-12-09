@@ -33,6 +33,8 @@ namespace commerce
       Catalogue& operator = (const Catalogue& p_Catalogue);
       
       void ajouterProduit(const Produit& p_nouveauProduit);
+      bool produitEstDejaPresent(const std::string& p_code) const;
+      void supprimerProduit(const std::string& p_code);
       size_t reqNombreProduits () const;
       void asgDateDerniereMiseAJour(const util::Date& p_dateDerniereMiseAJour);
       

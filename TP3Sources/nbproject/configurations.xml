@@ -9,6 +9,7 @@
       <itemPath>Date.h</itemPath>
       <itemPath>Electronique.h</itemPath>
       <itemPath>Produit.h</itemPath>
+      <itemPath>ProduitException.h</itemPath>
       <itemPath>Vetement.h</itemPath>
       <itemPath>validationFormat.h</itemPath>
     </logicalFolder>
@@ -94,6 +95,8 @@
       <item path="Produit.cpp" ex="false" tool="1" flavor2="0">
       </item>
       <item path="Produit.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="ProduitException.h" ex="false" tool="3" flavor2="0">
       </item>
       <item path="Vetement.cpp" ex="false" tool="1" flavor2="0">
       </item>
@@ -227,6 +230,8 @@
       <item path="Produit.cpp" ex="false" tool="1" flavor2="0">
       </item>
       <item path="Produit.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="ProduitException.h" ex="false" tool="3" flavor2="0">
       </item>
       <item path="Vetement.cpp" ex="false" tool="1" flavor2="0">
       </item>

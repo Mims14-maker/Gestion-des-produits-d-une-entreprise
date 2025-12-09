@@ -12,6 +12,15 @@
 
 #include <sstream>
 #include "Catalogue.h"
+#include "Date.h"
+#include "Electronique.h"
+#include "ContratException.h"
+#include "validationFormat.h"
+#include "Produit.h"
+#include "Vetement.h"
+#include <iostream>
+#include "ProduitException.h"
+
 
 using namespace std;
 using namespace util;
@@ -78,11 +87,39 @@ namespace commerce
     * \brief Ajoute un nouveau produit dans le pointeur intelligent.
     * \param p_nouveauProduit, le produit a ajouter.
     */
-    void Catalogue::ajouterProduit (const Produit& p_nouveauProduit)
+    
+    void Catalogue::ajouterProduit(const Produit& p_nouveauProduit)
     {
-       m_produits.push_back (p_nouveauProduit.clone());
-       m_dateDerniereMiseAJour = Date();
+        for(const auto& element : m_produits)
+        {
+              if (element->reqCode() == p_nouveauProduit.reqCode ())
+              {
+                 throw ProduitDejaPresentException("Le produit " + p_nouveauProduit.reqCode() + " existe déjà.");
+              }
+        }
+        
+        m_produits.push_back(p_nouveauProduit.clone()); 
+        m_dateDerniereMiseAJour = Date();
+       
     }
+
+    
+    void Catalogue::supprimerProduit(const string& p_code) 
+    {
+        for (auto iter = m_produits.begin (); iter < m_produits.end(); iter++)
+        {
+           if ((*iter)->reqCode() == p_code)
+            {
+               m_produits.erase (iter); 
+               return;
+            }
+        }   
+       
+        throw ProduitAbsentException("Vous essayez de supprimer le produit " + p_code + " qui n'existe pas.");
+    
+    }
+    
+    
     
     /**
     * \brief Modification de la date de la derniere mise a jour avec la date du systeme.
@@ -92,6 +129,27 @@ namespace commerce
     {
        m_dateDerniereMiseAJour = p_dateDerniereMiseAJour; 
     }
+    
+    /**
+     * \brief Boleen verifie si le code est deja present .
+     * \return true ou false.
+     */
+    bool Catalogue::produitEstDejaPresent(const string& p_code) const
+    { 
+      bool trouve = false;
+      std::vector<std::unique_ptr<Produit>> ::const_iterator iter;
+      for (iter = m_produits.begin (); iter != m_produits.end(); iter++)
+       {
+          if ( (*iter)->reqCode() == p_code ) 
+          {
+            trouve = true;  
+            
+          }
+       }
+       return trouve;
+      
+    }
+
     
     /**
     * \brief fonction accesseur récupérant le nombre de produits contenu dans le catalogue

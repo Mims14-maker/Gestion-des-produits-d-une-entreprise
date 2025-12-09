@@ -104,7 +104,7 @@ string afficherCatalogue(istream& p_fichier)
 int main ()
 {
     
-    ifstream fichier("/home/etudiant/Bureau/TP2/tp2hierarchiedeclasses-Mims14-maker/TP2Principal/catalogue_produits_valide.txt");
+    ifstream fichier("catalogue_produits_valide.txt");
     if (!fichier) 
     {
     cerr << "Erreur lors de l'ouverture du fichier." << std::endl;
