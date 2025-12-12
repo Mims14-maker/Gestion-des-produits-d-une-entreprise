@@ -16,6 +16,7 @@
 #include <QtWidgets/QMenu>
 #include <QtWidgets/QMenuBar>
 #include <QtWidgets/QStatusBar>
+#include <QtWidgets/QTextEdit>
 #include <QtWidgets/QWidget>
 
 QT_BEGIN_NAMESPACE
@@ -26,7 +27,9 @@ public:
     QAction *actionQuitter;
     QAction *actionElectronique;
     QAction *actionVetement;
+    QAction *actionSupprimer_produit;
     QWidget *centralwidget;
+    QTextEdit *affichage;
     QMenuBar *menubar;
     QMenu *menuMenu;
     QMenu *menuAjouter_Produit;
@@ -43,8 +46,13 @@ public:
         actionElectronique->setObjectName(QString::fromUtf8("actionElectronique"));
         actionVetement = new QAction(GestionCatalogue);
         actionVetement->setObjectName(QString::fromUtf8("actionVetement"));
+        actionSupprimer_produit = new QAction(GestionCatalogue);
+        actionSupprimer_produit->setObjectName(QString::fromUtf8("actionSupprimer_produit"));
         centralwidget = new QWidget(GestionCatalogue);
         centralwidget->setObjectName(QString::fromUtf8("centralwidget"));
+        affichage = new QTextEdit(centralwidget);
+        affichage->setObjectName(QString::fromUtf8("affichage"));
+        affichage->setGeometry(QRect(60, 20, 651, 481));
         GestionCatalogue->setCentralWidget(centralwidget);
         menubar = new QMenuBar(GestionCatalogue);
         menubar->setObjectName(QString::fromUtf8("menubar"));
@@ -60,6 +68,7 @@ public:
 
         menubar->addAction(menuMenu->menuAction());
         menuMenu->addAction(menuAjouter_Produit->menuAction());
+        menuMenu->addAction(actionSupprimer_produit);
         menuMenu->addAction(actionQuitter);
         menuAjouter_Produit->addAction(actionElectronique);
         menuAjouter_Produit->addAction(actionVetement);
@@ -67,6 +76,8 @@ public:
         retranslateUi(GestionCatalogue);
         QObject::connect(actionQuitter, SIGNAL(triggered()), GestionCatalogue, SLOT(close()));
         QObject::connect(actionVetement, SIGNAL(triggered()), GestionCatalogue, SLOT(dialogAjouterVetement()));
+        QObject::connect(actionSupprimer_produit, SIGNAL(triggered()), GestionCatalogue, SLOT(dialogSupprimerProduit()));
+        QObject::connect(actionElectronique, SIGNAL(triggered()), GestionCatalogue, SLOT(dialogAjouterElectronique()));
 
         QMetaObject::connectSlotsByName(GestionCatalogue);
     } // setupUi
@@ -77,6 +88,7 @@ public:
         actionQuitter->setText(QCoreApplication::translate("GestionCatalogue", "Quitter", nullptr));
         actionElectronique->setText(QCoreApplication::translate("GestionCatalogue", "Electronique", nullptr));
         actionVetement->setText(QCoreApplication::translate("GestionCatalogue", "Vetement", nullptr));
+        actionSupprimer_produit->setText(QCoreApplication::translate("GestionCatalogue", "Supprimer produit", nullptr));
         menuMenu->setTitle(QCoreApplication::translate("GestionCatalogue", "Menu", nullptr));
         menuAjouter_Produit->setTitle(QCoreApplication::translate("GestionCatalogue", "Ajouter Produit", nullptr));
     } // retranslateUi

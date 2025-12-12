@@ -4,19 +4,25 @@
     <logicalFolder name="HeaderFiles"
                    displayName="Header Files"
                    projectFiles="true">
+      <itemPath>DialogAjoutElectronique.h</itemPath>
       <itemPath>DialogAjoutVetement.h</itemPath>
+      <itemPath>DialogSupprimerProduit.h</itemPath>
       <itemPath>GestionCatalogue.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ResourceFiles"
                    displayName="Resource Files"
                    projectFiles="true">
+      <itemPath>DialogAjoutElectronique.ui</itemPath>
       <itemPath>DialogAjoutVetement.ui</itemPath>
+      <itemPath>DialogSupprimerProduit.ui</itemPath>
       <itemPath>GestionCatalogue.ui</itemPath>
     </logicalFolder>
     <logicalFolder name="SourceFiles"
                    displayName="Source Files"
                    projectFiles="true">
+      <itemPath>DialogAjoutElectronique.cpp</itemPath>
       <itemPath>DialogAjoutVetement.cpp</itemPath>
+      <itemPath>DialogSupprimerProduit.cpp</itemPath>
       <itemPath>GestionCatalogue.cpp</itemPath>
       <itemPath>main.cpp</itemPath>
     </logicalFolder>
@@ -66,11 +72,23 @@
           </linkerLibItems>
         </linkerTool>
       </compileType>
+      <item path="DialogAjoutElectronique.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="DialogAjoutElectronique.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DialogAjoutElectronique.ui" ex="false" tool="3" flavor2="0">
+      </item>
       <item path="DialogAjoutVetement.cpp" ex="false" tool="1" flavor2="0">
       </item>
       <item path="DialogAjoutVetement.h" ex="false" tool="3" flavor2="0">
       </item>
       <item path="DialogAjoutVetement.ui" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DialogSupprimerProduit.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="DialogSupprimerProduit.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DialogSupprimerProduit.ui" ex="false" tool="3" flavor2="0">
       </item>
       <item path="GestionCatalogue.cpp" ex="false" tool="1" flavor2="0">
       </item>
@@ -105,11 +123,23 @@
           <developmentMode>5</developmentMode>
         </asmTool>
       </compileType>
+      <item path="DialogAjoutElectronique.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="DialogAjoutElectronique.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DialogAjoutElectronique.ui" ex="false" tool="3" flavor2="0">
+      </item>
       <item path="DialogAjoutVetement.cpp" ex="false" tool="1" flavor2="0">
       </item>
       <item path="DialogAjoutVetement.h" ex="false" tool="3" flavor2="0">
       </item>
       <item path="DialogAjoutVetement.ui" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DialogSupprimerProduit.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="DialogSupprimerProduit.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DialogSupprimerProduit.ui" ex="false" tool="3" flavor2="0">
       </item>
       <item path="GestionCatalogue.cpp" ex="false" tool="1" flavor2="0">
       </item>

@@ -13,7 +13,18 @@
   <property name="windowTitle">
    <string>GestionCatalogue</string>
   </property>
-  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QTextEdit" name="affichage">
+    <property name="geometry">
+     <rect>
+      <x>60</x>
+      <y>20</y>
+      <width>651</width>
+      <height>481</height>
+     </rect>
+    </property>
+   </widget>
+  </widget>
   <widget class="QMenuBar" name="menubar">
    <property name="geometry">
     <rect>
@@ -35,6 +46,7 @@
      <addaction name="actionVetement"/>
     </widget>
     <addaction name="menuAjouter_Produit"/>
+    <addaction name="actionSupprimer_produit"/>
     <addaction name="actionQuitter"/>
    </widget>
    <addaction name="menuMenu"/>
@@ -53,6 +65,11 @@
   <action name="actionVetement">
    <property name="text">
     <string>Vetement</string>
+   </property>
+  </action>
+  <action name="actionSupprimer_produit">
+   <property name="text">
+    <string>Supprimer produit</string>
    </property>
   </action>
  </widget>
@@ -90,8 +107,42 @@
     </hint>
    </hints>
   </connection>
+  <connection>
+   <sender>actionSupprimer_produit</sender>
+   <signal>triggered()</signal>
+   <receiver>GestionCatalogue</receiver>
+   <slot>dialogSupprimerProduit()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>-1</x>
+     <y>-1</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>399</x>
+     <y>299</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>actionElectronique</sender>
+   <signal>triggered()</signal>
+   <receiver>GestionCatalogue</receiver>
+   <slot>dialogAjouterElectronique()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>-1</x>
+     <y>-1</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>399</x>
+     <y>299</y>
+    </hint>
+   </hints>
+  </connection>
  </connections>
  <slots>
   <slot>dialogAjouterVetement()</slot>
+  <slot>dialogSupprimerProduit()</slot>
+  <slot>dialogAjouterElectronique()</slot>
  </slots>
 </ui>

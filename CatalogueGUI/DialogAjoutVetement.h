@@ -23,8 +23,8 @@ public:
     std:: string reqDescription() const;
     double reqPrix() const;
     std:: string reqCode()const;
-    QString reqTaille()const;
-    QString reqCouleur() const;
+    std:: string reqTaille()const;
+    std:: string reqCouleur() const;
     
     private slots:
         void verification();

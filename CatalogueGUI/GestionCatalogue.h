@@ -26,8 +26,8 @@ public:
     
     private slots:
         void dialogAjouterVetement();
-        //void dialogAjouterElectronique();
-        //void dialogSupprimerProduit();
+        void dialogAjouterElectronique();
+        void dialogSupprimerProduit();
 
 private:
     Ui::GestionCatalogue widget;

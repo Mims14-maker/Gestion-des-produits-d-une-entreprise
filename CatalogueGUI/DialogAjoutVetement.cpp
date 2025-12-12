@@ -37,13 +37,13 @@ DialogAjoutVetement::~DialogAjoutVetement() {
  {
      return widget.code->text().toStdString();
  }
- QString DialogAjoutVetement:: reqTaille()const
+ string DialogAjoutVetement:: reqTaille()const
  {
-     return widget.taille->text();
+     return widget.taille->text().toStdString();
  }
- QString DialogAjoutVetement:: reqCouleur() const
-         {
-     return widget.couleur->text();
+ string DialogAjoutVetement:: reqCouleur() const
+ {
+     return widget.couleur->text().toStdString();
  }
     
  void DialogAjoutVetement:: verification()

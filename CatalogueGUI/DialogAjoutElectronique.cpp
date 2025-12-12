@@ -1,0 +1,74 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/qtFiles/form.cc to edit this template
+ */
+
+/*
+ * File:   DialogAjoutElectronique.cpp
+ * Author: etudiant
+ *
+ * Created on 12 décembre 2025, 14 h 49
+ */
+
+#include "DialogAjoutElectronique.h"
+#include <QMessageBox>
+#include "Electronique.h"
+#include"validationFormat.h"
+using namespace util;
+using namespace std;
+
+DialogAjoutElectronique::DialogAjoutElectronique() {
+    widget.setupUi(this);
+}
+
+DialogAjoutElectronique::~DialogAjoutElectronique() {
+}
+
+string DialogAjoutElectronique:: reqDescription() const
+ {
+     return widget.description->text().toStdString();
+ }
+ 
+ double DialogAjoutElectronique:: reqPrix() const
+ {
+     return widget.prix-> text().toDouble();
+ }
+ string DialogAjoutElectronique:: reqCode()const
+ {
+     return widget.code->text().toStdString();
+ }
+ int DialogAjoutElectronique:: reqGarantieMois() const
+ {
+     return widget.garantie->text().toInt();
+ }
+ 
+ bool DialogAjoutElectronique:: reqEstReconditionne() const
+ {
+     return widget.condition->text().toInt();
+ }
+  void DialogAjoutElectronique:: verification()
+ {
+     if (reqDescription().empty())
+     {
+      QString message ("La description ne doit pas etre vide.");
+      QMessageBox :: information(this, "ERREUR", message);
+      return; 
+  
+     }
+     
+     if (reqPrix ()< 0)
+    {
+      QString message ("Le prix doit etre superieur a 0 ou nul.");
+      QMessageBox :: information(this, "ERREUR", message);
+      return;
+    }
+     
+     if (reqCode () != genererCodeProduit(reqDescription() , reqPrix()))
+    {
+      QString message ("Le code est incorrect.");
+      QMessageBox :: information(this, "ERREUR", message);
+      return;
+    }
+    accept();
+ }
+ 

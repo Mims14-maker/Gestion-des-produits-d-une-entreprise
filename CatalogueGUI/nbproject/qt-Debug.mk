@@ -52,14 +52,22 @@ OBJECTS_DIR   = build/Debug/GNU-Linux/
 
 ####### Files
 
-SOURCES       = DialogAjoutVetement.cpp \
+SOURCES       = DialogAjoutElectronique.cpp \
+		DialogAjoutVetement.cpp \
+		DialogSupprimerProduit.cpp \
 		GestionCatalogue.cpp \
-		main.cpp moc_DialogAjoutVetement.cpp \
+		main.cpp moc_DialogAjoutElectronique.cpp \
+		moc_DialogAjoutVetement.cpp \
+		moc_DialogSupprimerProduit.cpp \
 		moc_GestionCatalogue.cpp
-OBJECTS       = build/Debug/GNU-Linux/DialogAjoutVetement.o \
+OBJECTS       = build/Debug/GNU-Linux/DialogAjoutElectronique.o \
+		build/Debug/GNU-Linux/DialogAjoutVetement.o \
+		build/Debug/GNU-Linux/DialogSupprimerProduit.o \
 		build/Debug/GNU-Linux/GestionCatalogue.o \
 		build/Debug/GNU-Linux/main.o \
+		build/Debug/GNU-Linux/moc_DialogAjoutElectronique.o \
 		build/Debug/GNU-Linux/moc_DialogAjoutVetement.o \
+		build/Debug/GNU-Linux/moc_DialogSupprimerProduit.o \
 		build/Debug/GNU-Linux/moc_GestionCatalogue.o
 DIST          = /usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/spec_pre.prf \
 		/usr/lib/x86_64-linux-gnu/qt5/mkspecs/common/unix.conf \
@@ -142,8 +150,12 @@ DIST          = /usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/spec_pre.prf \
 		/usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/exceptions.prf \
 		/usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/yacc.prf \
 		/usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/lex.prf \
-		nbproject/nbproject/qt-Debug.pro DialogAjoutVetement.h \
-		GestionCatalogue.h DialogAjoutVetement.cpp \
+		nbproject/nbproject/qt-Debug.pro DialogAjoutElectronique.h \
+		DialogAjoutVetement.h \
+		DialogSupprimerProduit.h \
+		GestionCatalogue.h DialogAjoutElectronique.cpp \
+		DialogAjoutVetement.cpp \
+		DialogSupprimerProduit.cpp \
 		GestionCatalogue.cpp \
 		main.cpp
 QMAKE_TARGET  = CatalogueGUI
@@ -154,7 +166,7 @@ TARGET        = dist/Debug/GNU-Linux/CatalogueGUI
 first: all
 ####### Build rules
 
-dist/Debug/GNU-Linux/CatalogueGUI: ui_DialogAjoutVetement.h ui_GestionCatalogue.h $(OBJECTS)  
+dist/Debug/GNU-Linux/CatalogueGUI: ui_DialogAjoutElectronique.h ui_DialogAjoutVetement.h ui_DialogSupprimerProduit.h ui_GestionCatalogue.h $(OBJECTS)  
 	@test -d dist/Debug/GNU-Linux/ || mkdir -p dist/Debug/GNU-Linux/
 	$(LINK) $(LFLAGS) -o $(TARGET) $(OBJECTS) $(OBJCOMP) $(LIBS)
 
@@ -338,9 +350,9 @@ distdir: FORCE
 	@test -d $(DISTDIR) || mkdir -p $(DISTDIR)
 	$(COPY_FILE) --parents $(DIST) $(DISTDIR)/
 	$(COPY_FILE) --parents /usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/data/dummy.cpp $(DISTDIR)/
-	$(COPY_FILE) --parents DialogAjoutVetement.h GestionCatalogue.h $(DISTDIR)/
-	$(COPY_FILE) --parents DialogAjoutVetement.cpp GestionCatalogue.cpp main.cpp $(DISTDIR)/
-	$(COPY_FILE) --parents DialogAjoutVetement.ui GestionCatalogue.ui $(DISTDIR)/
+	$(COPY_FILE) --parents DialogAjoutElectronique.h DialogAjoutVetement.h DialogSupprimerProduit.h GestionCatalogue.h $(DISTDIR)/
+	$(COPY_FILE) --parents DialogAjoutElectronique.cpp DialogAjoutVetement.cpp DialogSupprimerProduit.cpp GestionCatalogue.cpp main.cpp $(DISTDIR)/
+	$(COPY_FILE) --parents DialogAjoutElectronique.ui DialogAjoutVetement.ui DialogSupprimerProduit.ui GestionCatalogue.ui $(DISTDIR)/
 
 
 clean: compiler_clean 
@@ -372,14 +384,26 @@ compiler_moc_predefs_clean:
 moc_predefs.h: /usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/data/dummy.cpp
 	g++ -pipe -g -Wall -Wextra -dM -E -o moc_predefs.h /usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/data/dummy.cpp
 
-compiler_moc_header_make_all: moc_DialogAjoutVetement.cpp moc_GestionCatalogue.cpp
+compiler_moc_header_make_all: moc_DialogAjoutElectronique.cpp moc_DialogAjoutVetement.cpp moc_DialogSupprimerProduit.cpp moc_GestionCatalogue.cpp
 compiler_moc_header_clean:
-	-$(DEL_FILE) moc_DialogAjoutVetement.cpp moc_GestionCatalogue.cpp
+	-$(DEL_FILE) moc_DialogAjoutElectronique.cpp moc_DialogAjoutVetement.cpp moc_DialogSupprimerProduit.cpp moc_GestionCatalogue.cpp
+moc_DialogAjoutElectronique.cpp: DialogAjoutElectronique.h \
+		ui_DialogAjoutElectronique.h \
+		moc_predefs.h \
+		/usr/lib/qt5/bin/moc
+	/usr/lib/qt5/bin/moc $(DEFINES) --include /home/etudiant/Bureau/TP3/tp3integration-equipe64/CatalogueGUI/moc_predefs.h -I/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -I/home/etudiant/Bureau/TP3/tp3integration-equipe64/CatalogueGUI/nbproject -I/home/etudiant/Bureau/TP3/tp3integration-equipe64/CatalogueGUI/TP3Sources -I/usr/include/x86_64-linux-gnu/qt5 -I/usr/include/x86_64-linux-gnu/qt5/QtWidgets -I/usr/include/x86_64-linux-gnu/qt5/QtGui -I/usr/include/x86_64-linux-gnu/qt5/QtCore -I. -I/usr/include/c++/13 -I/usr/include/x86_64-linux-gnu/c++/13 -I/usr/include/c++/13/backward -I/usr/lib/gcc/x86_64-linux-gnu/13/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include DialogAjoutElectronique.h -o moc_DialogAjoutElectronique.cpp
+
 moc_DialogAjoutVetement.cpp: DialogAjoutVetement.h \
 		ui_DialogAjoutVetement.h \
 		moc_predefs.h \
 		/usr/lib/qt5/bin/moc
 	/usr/lib/qt5/bin/moc $(DEFINES) --include /home/etudiant/Bureau/TP3/tp3integration-equipe64/CatalogueGUI/moc_predefs.h -I/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -I/home/etudiant/Bureau/TP3/tp3integration-equipe64/CatalogueGUI/nbproject -I/home/etudiant/Bureau/TP3/tp3integration-equipe64/CatalogueGUI/TP3Sources -I/usr/include/x86_64-linux-gnu/qt5 -I/usr/include/x86_64-linux-gnu/qt5/QtWidgets -I/usr/include/x86_64-linux-gnu/qt5/QtGui -I/usr/include/x86_64-linux-gnu/qt5/QtCore -I. -I/usr/include/c++/13 -I/usr/include/x86_64-linux-gnu/c++/13 -I/usr/include/c++/13/backward -I/usr/lib/gcc/x86_64-linux-gnu/13/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include DialogAjoutVetement.h -o moc_DialogAjoutVetement.cpp
+
+moc_DialogSupprimerProduit.cpp: DialogSupprimerProduit.h \
+		ui_DialogSupprimerProduit.h \
+		moc_predefs.h \
+		/usr/lib/qt5/bin/moc
+	/usr/lib/qt5/bin/moc $(DEFINES) --include /home/etudiant/Bureau/TP3/tp3integration-equipe64/CatalogueGUI/moc_predefs.h -I/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -I/home/etudiant/Bureau/TP3/tp3integration-equipe64/CatalogueGUI/nbproject -I/home/etudiant/Bureau/TP3/tp3integration-equipe64/CatalogueGUI/TP3Sources -I/usr/include/x86_64-linux-gnu/qt5 -I/usr/include/x86_64-linux-gnu/qt5/QtWidgets -I/usr/include/x86_64-linux-gnu/qt5/QtGui -I/usr/include/x86_64-linux-gnu/qt5/QtCore -I. -I/usr/include/c++/13 -I/usr/include/x86_64-linux-gnu/c++/13 -I/usr/include/c++/13/backward -I/usr/lib/gcc/x86_64-linux-gnu/13/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include DialogSupprimerProduit.h -o moc_DialogSupprimerProduit.cpp
 
 moc_GestionCatalogue.cpp: GestionCatalogue.h \
 		ui_GestionCatalogue.h \
@@ -398,12 +422,20 @@ compiler_moc_objc_header_make_all:
 compiler_moc_objc_header_clean:
 compiler_moc_source_make_all:
 compiler_moc_source_clean:
-compiler_uic_make_all: ui_DialogAjoutVetement.h ui_GestionCatalogue.h
+compiler_uic_make_all: ui_DialogAjoutElectronique.h ui_DialogAjoutVetement.h ui_DialogSupprimerProduit.h ui_GestionCatalogue.h
 compiler_uic_clean:
-	-$(DEL_FILE) ui_DialogAjoutVetement.h ui_GestionCatalogue.h
+	-$(DEL_FILE) ui_DialogAjoutElectronique.h ui_DialogAjoutVetement.h ui_DialogSupprimerProduit.h ui_GestionCatalogue.h
+ui_DialogAjoutElectronique.h: DialogAjoutElectronique.ui \
+		/usr/lib/qt5/bin/uic
+	/usr/lib/qt5/bin/uic DialogAjoutElectronique.ui -o ui_DialogAjoutElectronique.h
+
 ui_DialogAjoutVetement.h: DialogAjoutVetement.ui \
 		/usr/lib/qt5/bin/uic
 	/usr/lib/qt5/bin/uic DialogAjoutVetement.ui -o ui_DialogAjoutVetement.h
+
+ui_DialogSupprimerProduit.h: DialogSupprimerProduit.ui \
+		/usr/lib/qt5/bin/uic
+	/usr/lib/qt5/bin/uic DialogSupprimerProduit.ui -o ui_DialogSupprimerProduit.h
 
 ui_GestionCatalogue.h: GestionCatalogue.ui \
 		/usr/lib/qt5/bin/uic
@@ -419,12 +451,23 @@ compiler_clean: compiler_moc_predefs_clean compiler_moc_header_clean compiler_ui
 
 ####### Compile
 
+build/Debug/GNU-Linux/DialogAjoutElectronique.o: DialogAjoutElectronique.cpp DialogAjoutElectronique.h \
+		ui_DialogAjoutElectronique.h \
+		../TP3Sources/Electronique.h \
+		../TP3Sources/Produit.h \
+		../TP3Sources/validationFormat.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o build/Debug/GNU-Linux/DialogAjoutElectronique.o DialogAjoutElectronique.cpp
+
 build/Debug/GNU-Linux/DialogAjoutVetement.o: DialogAjoutVetement.cpp DialogAjoutVetement.h \
 		ui_DialogAjoutVetement.h \
 		../TP3Sources/Vetement.h \
 		../TP3Sources/Produit.h \
 		../TP3Sources/validationFormat.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o build/Debug/GNU-Linux/DialogAjoutVetement.o DialogAjoutVetement.cpp
+
+build/Debug/GNU-Linux/DialogSupprimerProduit.o: DialogSupprimerProduit.cpp DialogSupprimerProduit.h \
+		ui_DialogSupprimerProduit.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o build/Debug/GNU-Linux/DialogSupprimerProduit.o DialogSupprimerProduit.cpp
 
 build/Debug/GNU-Linux/GestionCatalogue.o: GestionCatalogue.cpp GestionCatalogue.h \
 		ui_GestionCatalogue.h \
@@ -436,7 +479,12 @@ build/Debug/GNU-Linux/GestionCatalogue.o: GestionCatalogue.cpp GestionCatalogue.
 		../TP3Sources/Vetement.h \
 		../TP3Sources/Electronique.h \
 		DialogAjoutVetement.h \
-		ui_DialogAjoutVetement.h
+		ui_DialogAjoutVetement.h \
+		DialogAjoutElectronique.h \
+		ui_DialogAjoutElectronique.h \
+		DialogSupprimerProduit.h \
+		ui_DialogSupprimerProduit.h \
+		../TP3Sources/ProduitException.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o build/Debug/GNU-Linux/GestionCatalogue.o GestionCatalogue.cpp
 
 build/Debug/GNU-Linux/main.o: main.cpp GestionCatalogue.h \
@@ -450,8 +498,14 @@ build/Debug/GNU-Linux/main.o: main.cpp GestionCatalogue.h \
 		../TP3Sources/Electronique.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o build/Debug/GNU-Linux/main.o main.cpp
 
+build/Debug/GNU-Linux/moc_DialogAjoutElectronique.o: moc_DialogAjoutElectronique.cpp 
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o build/Debug/GNU-Linux/moc_DialogAjoutElectronique.o moc_DialogAjoutElectronique.cpp
+
 build/Debug/GNU-Linux/moc_DialogAjoutVetement.o: moc_DialogAjoutVetement.cpp 
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o build/Debug/GNU-Linux/moc_DialogAjoutVetement.o moc_DialogAjoutVetement.cpp
+
+build/Debug/GNU-Linux/moc_DialogSupprimerProduit.o: moc_DialogSupprimerProduit.cpp 
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o build/Debug/GNU-Linux/moc_DialogSupprimerProduit.o moc_DialogSupprimerProduit.cpp
 
 build/Debug/GNU-Linux/moc_GestionCatalogue.o: moc_GestionCatalogue.cpp 
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o build/Debug/GNU-Linux/moc_GestionCatalogue.o moc_GestionCatalogue.cpp
