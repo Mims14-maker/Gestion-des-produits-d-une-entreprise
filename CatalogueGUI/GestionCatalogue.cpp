@@ -48,8 +48,6 @@ GestionCatalogue:: dialogAjouterVetement ()
           QString message = (vet.what());
           QMessageBox :: information (this, "ERREUR", message);
       }
-      //m_catalogue.ajouterProduit(shirt);
-      //widget.affichage -> setText (m_catalogue.reqCatalogueFormate().c_str());
       widget.affichage -> setPlainText
      (m_catalogue.reqCatalogueFormate().c_str());
     }

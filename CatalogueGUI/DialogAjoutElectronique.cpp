@@ -69,6 +69,19 @@ string DialogAjoutElectronique:: reqDescription() const
       QMessageBox :: information(this, "ERREUR", message);
       return;
     }
+     
+     if (reqGarantieMois ()< 0)
+    {
+      QString message ("La garantie par mois doit etre superieur a 0 ou nul.");
+      QMessageBox :: information(this, "ERREUR", message);
+      return;
+    }
+     if (reqEstReconditionne() != 1 && reqEstReconditionne () != 0)
+    {
+      QString message ("La valeur de la condition doit etre 1(reconditionné) ou 0(non reconditionnée).");
+      QMessageBox :: information(this, "ERREUR", message);
+      return;
+    }
     accept();
  }
  

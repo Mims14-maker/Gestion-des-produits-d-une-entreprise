@@ -94,7 +94,7 @@ namespace commerce
         {
               if (element->reqCode() == p_nouveauProduit.reqCode ())
               {
-                 throw ProduitDejaPresentException("Le produit " + to_string(p_nouveauProduit.reqCode()) + " existe déjà.");
+                 throw ProduitDejaPresentException("Le produit " + p_nouveauProduit.reqCode() + " existe déjà.");
               }
         }
         
@@ -115,7 +115,7 @@ namespace commerce
             }
         }   
        
-        throw ProduitAbsentException("Vous essayez de supprimer le produit " + to_string(p_code) + " qui n'existe pas.");
+        throw ProduitAbsentException("Vous essayez de supprimer le produit " + p_code + " qui n'existe pas.");
     
     }
     
