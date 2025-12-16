@@ -120,14 +120,23 @@ namespace commerce
     }
     
     
+    /**
+    * \brief Modification du nom du catalogue.
+    * \param p_nom, le nouveau nom.
+    */
+    void Catalogue::asgDateDerniereMiseAJour(const util::Date& p_dateDerniereMiseAJour)
+    {
+       m_dateDerniereMiseAJour = p_dateDerniereMiseAJour; 
+    }
+    
     
     /**
     * \brief Modification de la date de la derniere mise a jour avec la date du systeme.
     * \param p_dateDerniereMiseAJour, la nouvelle date.
     */
-    void Catalogue::asgDateDerniereMiseAJour(const util::Date& p_dateDerniereMiseAJour)
+    void Catalogue::asgNom(const string& p_nom)
     {
-       m_dateDerniereMiseAJour = p_dateDerniereMiseAJour; 
+       m_nom = p_nom;
     }
     
     /**

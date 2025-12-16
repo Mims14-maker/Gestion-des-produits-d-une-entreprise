@@ -118,16 +118,6 @@
     </rect>
    </property>
   </widget>
-  <widget class="QLineEdit" name="condition">
-   <property name="geometry">
-    <rect>
-     <x>210</x>
-     <y>330</y>
-     <width>361</width>
-     <height>24</height>
-    </rect>
-   </property>
-  </widget>
   <widget class="QPushButton" name="ok">
    <property name="geometry">
     <rect>
@@ -139,6 +129,19 @@
    </property>
    <property name="text">
     <string>OK</string>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="condition">
+   <property name="geometry">
+    <rect>
+     <x>220</x>
+     <y>330</y>
+     <width>83</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
    </property>
   </widget>
  </widget>

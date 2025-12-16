@@ -44,7 +44,7 @@ string DialogAjoutElectronique:: reqDescription() const
  
  bool DialogAjoutElectronique:: reqEstReconditionne() const
  {
-     return widget.condition->text().toInt();
+     return widget.condition->isChecked();
  }
   void DialogAjoutElectronique:: verification()
  {
@@ -78,7 +78,7 @@ string DialogAjoutElectronique:: reqDescription() const
     }
      if (reqEstReconditionne() != 1 && reqEstReconditionne () != 0)
     {
-      QString message ("La valeur de la condition doit etre 1(reconditionné) ou 0(non reconditionnée).");
+      QString message ("La valeur de la condition doit etre oui(reconditionné) ou non(non reconditionnée).");
       QMessageBox :: information(this, "ERREUR", message);
       return;
     }

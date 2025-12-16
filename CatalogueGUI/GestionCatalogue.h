@@ -15,6 +15,7 @@
 
 #include "ui_GestionCatalogue.h"
 #include "Catalogue.h"
+#include <sstream>
 
 
 class GestionCatalogue : public QMainWindow 
@@ -23,6 +24,7 @@ class GestionCatalogue : public QMainWindow
 public:
     GestionCatalogue();
     virtual ~GestionCatalogue();
+    void afficherCatalogue(std::istream& p_fichier, commerce::Catalogue& p_catalogue);
     
     private slots:
         void dialogAjouterVetement();
@@ -32,6 +34,7 @@ public:
 private:
     Ui::GestionCatalogue widget;
     commerce::Catalogue m_catalogue;
+  
 };
 
 #endif /* _GESTIONCATALOGUE_H */

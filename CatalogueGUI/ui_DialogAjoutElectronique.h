@@ -11,6 +11,7 @@
 
 #include <QtCore/QVariant>
 #include <QtWidgets/QApplication>
+#include <QtWidgets/QCheckBox>
 #include <QtWidgets/QDialog>
 #include <QtWidgets/QLabel>
 #include <QtWidgets/QLineEdit>
@@ -30,8 +31,8 @@ public:
     QLineEdit *code;
     QLineEdit *description;
     QLineEdit *garantie;
-    QLineEdit *condition;
     QPushButton *ok;
+    QCheckBox *condition;
 
     void setupUi(QDialog *DialogAjoutElectronique)
     {
@@ -65,12 +66,12 @@ public:
         garantie = new QLineEdit(DialogAjoutElectronique);
         garantie->setObjectName(QString::fromUtf8("garantie"));
         garantie->setGeometry(QRect(210, 260, 361, 24));
-        condition = new QLineEdit(DialogAjoutElectronique);
-        condition->setObjectName(QString::fromUtf8("condition"));
-        condition->setGeometry(QRect(210, 330, 361, 24));
         ok = new QPushButton(DialogAjoutElectronique);
         ok->setObjectName(QString::fromUtf8("ok"));
         ok->setGeometry(QRect(300, 510, 171, 24));
+        condition = new QCheckBox(DialogAjoutElectronique);
+        condition->setObjectName(QString::fromUtf8("condition"));
+        condition->setGeometry(QRect(220, 330, 83, 22));
 
         retranslateUi(DialogAjoutElectronique);
         QObject::connect(ok, SIGNAL(clicked()), DialogAjoutElectronique, SLOT(verification()));
@@ -87,6 +88,7 @@ public:
         label_4->setText(QCoreApplication::translate("DialogAjoutElectronique", "Garantie :", nullptr));
         label_5->setText(QCoreApplication::translate("DialogAjoutElectronique", "Reconditionn\303\251 :", nullptr));
         ok->setText(QCoreApplication::translate("DialogAjoutElectronique", "OK", nullptr));
+        condition->setText(QString());
     } // retranslateUi
 
 };

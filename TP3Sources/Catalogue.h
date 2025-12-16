@@ -37,6 +37,7 @@ namespace commerce
       void supprimerProduit(const std::string& p_code);
       size_t reqNombreProduits () const;
       void asgDateDerniereMiseAJour(const util::Date& p_dateDerniereMiseAJour);
+      void asgNom(const std::string& p_nom);
       
       const std::string& reqNom () const;
       const util::Date& reqDateDerniereMiseAJour() const;
